@@ -1,0 +1,3916 @@
+# Notas de The Black Onyx. L nombre, C comentario, B cabecera, D datos, F anchura
+D 0x4000 0x4010 cabecera "AB" y la direccion de INIT, 4010h
+D 0x40AD 0x412F mensaje_40ad "キャラクタが セーブしてある カセットを よういして ください。 キャラクタを まだ つくってないなら MENU に もどって つくって ください。 カセットの じゅんびは いいですか ? [RET]"
+D 0x4168 0x4182 mensaje_4168 "PREPARE TO DIE!!"
+D 0x4295 0x42AE mensaje_4295 "Gameを つづけますか ? [Y/N]"
+D 0x42AE 0x42CA mensaje_42ae "ここで セーブ しますか ? [Y/N]"
+D 0x439A 0x43B7 mensaje_439a "だれの くすり ? [N] nobody"
+D 0x43B7 0x43BA mensaje_43b7 un texto vacio
+D 0x43BA 0x43BC mensaje_43ba "("
+D 0x43BC 0x43BF mensaje_43bc ")"
+D 0x43BF 0x43C1 mensaje_43bf un texto vacio
+D 0x43C1 0x43C5 mensaje_43c1 un texto vacio
+D 0x43C5 0x43D0 mensaje_43c5 "は もっていません。"
+D 0x43D0 0x43EE mensaje_43d0 "だれが つかう ? [N] nobody"
+D 0x441B 0x444A mensaje_441b "メッセージの ひょうじ じかんを どれくらいに しますか [0-("
+D 0x444A 0x4451 mensaje_444a ")-9] ?"
+D 0x44FC 0x4500 mensaje_44fc un texto vacio
+D 0x4500 0x4506 mensaje_4500 "G.P."
+D 0x4506 0x450B mensaje_4506 un texto vacio
+D 0x450B 0x450E mensaje_450b un texto vacio
+D 0x450E 0x4514 mensaje_450e "[ANY]"
+D 0x456B 0x4587 potencias_de_dos En decimal: 1, 2, 4... para pasar un numero a cifras
+D 0x463D 0x4647 mensaje_463d "すすめません!!"
+D 0x4675 0x467D cuantas_clases_de_bicho Por piso: entre cuantas se sortea
+D 0x46DD 0x46EC mensaje_46dd "かべの いろは"
+D 0x471B 0x471F colores_de_los_muros Muro, puerta secreta, lados y puerta
+D 0x4762 0x476A a_donde_mira Cuanto suma a la X y a la Y cada direccion: norte, este, sur y oeste
+D 0x4826 0x485D mensaje_4826 "(c) 1984 B.P.S. (c) 1985 ASCII Corporation"
+D 0x485D 0x48FD rotulo_The Cinco caracteres por dos
+D 0x48FD 0x4B0D rotulo_Black Once por tres
+D 0x4B0D 0x4C8D rotulo_O Cuatro por seis
+D 0x4C8D 0x4DDD rotulo_nyx Siete por tres
+D 0x522F 0x5235 vocales Para inventar nombres
+D 0x5247 0x525C consonantes Para inventar nombres
+D 0x5352 0x536E mensaje_5352 "ONYXを めざして がんばりましょう!!"
+D 0x536E 0x53CA mensaje_536e "なにを はなしかけますか ? [J] Join us. [G] Good luck & goodbye. [Y] Your money or your life."
+D 0x5430 0x5456 mensaje_5430 "つぎも うまく にげれるとは かぎりませんよ..."
+D 0x5456 0x5469 mensaje_5456 "しまった! にげられない!"
+D 0x54AC 0x54BD mensaje_54ac "にげて いった..."
+D 0x56A9 0x56C9 mensaje_56a9 "*** CONGRATULATIONS ***"
+D 0x56C9 0x56D2 mensaje_56c9 "は レベル"
+D 0x56D2 0x56DB mensaje_56d2 "に なりました。"
+D 0x5724 0x573F mensaje_5724 "てきは まほうの マントを きていた!!"
+D 0x573F 0x5767 mensaje_573f "だれが これを つかう? [N] Nobody"
+D 0x582A 0x582F mensaje_582a un texto vacio
+D 0x582F 0x584B mensaje_582f "は これいじょう goldを もてません。"
+D 0x584B 0x585E mensaje_584b "G.P.の goldを みつけた!"
+D 0x585E 0x5874 mensaje_585e "G.P.ずつの goldを みつけた!"
+D 0x58ED 0x5932 nombres_de_las_armas Nueve
+D 0x5932 0x593E mensaje_5932 "すばらしい"
+D 0x593E 0x5946 mensaje_593e "を みつけた!"
+D 0x59B1 0x59DE nombres_de_las_armaduras Cinco
+D 0x5D4B 0x5D50 mensaje_5d4b un texto vacio
+D 0x5D50 0x5D5A mensaje_5d50 "が"
+D 0x5D5A 0x5D62 mensaje_5d5a "を よけた。"
+D 0x5D62 0x5D6C mensaje_5d62 "を うけとめた。"
+D 0x5D6C 0x5D76 mensaje_5d6c "に"
+D 0x5D76 0x5D89 mensaje_5d76 "の ダメージを あたえた!"
+D 0x5D89 0x5D8E mensaje_5d89 "が"
+D 0x5D8E 0x5D97 mensaje_5d8e "を しとめた!"
+D 0x5D97 0x5DB2 mensaje_5d97 "*** GOOD SHOT!! ***"
+D 0x5E18 0x5E36 mensaje_5e18 "どれを こうげきしますか"
+D 0x5E36 0x5E39 mensaje_5e36 "?"
+D 0x5E78 0x5E7B mensaje_5e78 un texto vacio
+D 0x5E7B 0x5E7D mensaje_5e7b "("
+D 0x5E7D 0x5E7F mensaje_5e7d ")"
+D 0x5E7F 0x5E81 mensaje_5e7f un texto vacio
+D 0x5E9A 0x5EAE mensaje_5e9a "*** BATTLE ***"
+D 0x5EAE 0x5EEB mensaje_5eae "どうしますか ? [A] Attack [R] Run [T] Talk"
+D 0x5EEB 0x5EFF mensaje_5eeb "なにか ちかづいてきた !!"
+D 0x5EFF 0x5F55 mensaje_5eff "ONYX を はっけんしました !! Keyword は YGGDRASIL です。 [RETURN]"
+D 0x5F55 0x5F58 mensaje_5f55 un texto vacio
+D 0x5F58 0x5F5B mensaje_5f58 un texto vacio
+D 0x5F82 0x5FD2 que_bichos_hay Por piso, diez: el 0 es gente, y el resto, el numero del bicho
+D 0x5FD2 0x6022 cuanto_salen Por piso, los mismos diez: tantas veces de cada cien
+D 0x6022 0x6072 cuantos_juntos Por piso, los mismos diez: cuantos mas pueden venir
+D 0x608B 0x6156 como_es_cada_bicho Veintinueve, de siete numeros: vida, destreza, fuerza, arma, defensa, lo que se escapa y lo que lleva
+D 0x616D 0x621E nombres_de_los_bichos Veintinueve
+D 0x62A5 0x62AD raya_de_la_vida_1 El sprite que tapa la barra
+D 0x6412 0x6466 dibujo_de_cada_bicho Veintiocho: cuanto mide y donde esta
+D 0x6466 0x6476 dibujo_pequeno_sin_usar El del bicho 0, que no existe
+D 0x6476 0x6636 dibujos_pequenos Los que van detras del primero, de dieciseis bytes
+D 0x6636 0x7746 dibujos_de_los_bichos Veintiocho, del lobo al kraken: ocho bytes de forma y ocho de color por caracter
+D 0x7754 0x7774 que_hace_cada_casilla Dieciseis rutinas
+D 0x77E4 0x77E7 mensaje_77e4 "くろ"
+D 0x77EE 0x77F1 mensaje_77ee "あか"
+D 0x77F8 0x77FD mensaje_77f8 "むらさき"
+D 0x7804 0x7809 mensaje_7804 "みどり"
+D 0x7810 0x7813 mensaje_7810 "あお"
+D 0x781A 0x781E mensaje_781a "きいろ"
+D 0x782D 0x7830 mensaje_782d "しろ"
+D 0x785C 0x785D ret_suelto Un RET al que no llega nadie
+D 0x785D 0x7A57 sitios_con_letrero Ciento una: X, Y, hacia donde se mira y que rutina. FFh, se acabo
+D 0x7C38 0x7C74 mensaje_7c38 "いらっしゃいませ。 わたしは とう ぎんこうの すいとうがかりの Tyr Pendragonです。"
+D 0x7C74 0x7C9C mensaje_7c74 "どなたを おてつだい しましょうか ? [N] Nobody"
+D 0x7C9C 0x7CCB mensaje_7c9c "[D] Deposit [W] Withdraw [L] Leave"
+D 0x7CCB 0x7CCF mensaje_7ccb un texto vacio
+D 0x7CCF 0x7CDC mensaje_7ccf "おてもちは"
+D 0x7CDC 0x7CF8 mensaje_7cdc "です。 おいくら ごにゅうきんで ?"
+D 0x7CF8 0x7D04 mensaje_7cf8 "の よきんは"
+D 0x7D04 0x7D21 mensaje_7d04 "です。 おいくら おひきだしですか ?"
+D 0x7D21 0x7D27 mensaje_7d21 "G.P."
+D 0x7F1E 0x7F4E mensaje_7f1e "わたしは Slea<A4>いしゃです。 どれどれ しんさつして あげましょう。"
+D 0x7F4E 0x7F51 mensaje_7f4e un texto vacio
+D 0x7F51 0x7F5A mensaje_7f51 "ちりょうには"
+D 0x7F5A 0x7F76 mensaje_7f5a "かかりますが よろしいですか? [Y/N]"
+D 0x8041 0x805A mensaje_8041 "わたしは Slea という いしゃです。"
+D 0x805A 0x807D mensaje_805a "だれを みて あげましょうか? [L] Leave"
+D 0x807D 0x8081 mensaje_807d un texto vacio
+D 0x8081 0x8088 mensaje_8081 "けんさには"
+D 0x8088 0x80A8 mensaje_8088 "ひつようですが よろしいですか ? [Y/N]"
+D 0x80A8 0x80B2 mensaje_80a8 "LVL ="
+D 0x80B2 0x80BC mensaje_80b2 "LIFE="
+D 0x80BC 0x80C6 mensaje_80bc "STR ="
+D 0x80C6 0x80D0 mensaje_80c6 "DEX ="
+D 0x81ED 0x8229 mensaje_81ed "いらっしゃいませ。 わたし Pandora やくざいしよ。 くすりと その ようきを おいてます。"
+D 0x8229 0x822D mensaje_8229 un texto vacio
+D 0x822D 0x823D mensaje_822d "は ようきを もっていません。"
+D 0x823D 0x8256 mensaje_823d "は すでに ようきを もっています。"
+D 0x8256 0x8268 mensaje_8256 "の ようきには もうはいりません。"
+D 0x8268 0x8288 articulos_de_la_botica Precio y letrero de cada uno
+D 0x8328 0x839D articulos_de_la_armeria Cinco: precio y letrero
+D 0x839D 0x83D1 mensaje_839d "ようこそ いらっしゃいませ。 わたしは Blick Armstrong と もうします。"
+D 0x83D1 0x83D4 mensaje_83d1 un texto vacio
+D 0x83D4 0x83F0 mensaje_83d4 "です。 どなたが おかいに なりますか ?"
+D 0x83F0 0x8422 mensaje_83f0 "[ANY KEY] Next Item [L] Leave"
+D 0x8422 0x8439 mensaje_8422 "どなたが おつかいに なりますか ?"
+D 0x8439 0x843D mensaje_8439 un texto vacio
+D 0x843D 0x8452 mensaje_843d "さん おかねが たりません。"
+D 0x8553 0x8555 mensaje_8553 ":"
+D 0x8555 0x8558 mensaje_8555 un texto vacio
+D 0x8558 0x855B mensaje_8558 un texto vacio
+D 0x8573 0x8576 mensaje_8573 un texto vacio
+D 0x8576 0x8580 mensaje_8576 "[ANY KEY]"
+D 0x85FC 0x864A mensaje_85fc "おれは この くに いちばんの Shield メーカー Hrolf Battershield だ。 なにか かってけよ。"
+D 0x864A 0x868F articulos_de_los_escudos Tres: precio y letrero
+D 0x86D5 0x8717 mensaje_86d5 "あなたの Weaponは りょうてで もつ ものです。 Weaponを てばなしますか ? [Y/N]"
+D 0x8793 0x87BF mensaje_8793 "いらっしゃいませ。 Darnoc ぶき せんもんで ございます。"
+D 0x87BF 0x8881 articulos_de_las_armas Nueve: precio y letrero
+D 0x88E7 0x8930 mensaje_88e7 "Shieldを もっていては この Weaponは つかえません。 Shieldを てばなしますか ? [Y/N]"
+D 0x89CC 0x89F6 mensaje_89cc "いらっしゃい。 Niels Hjelmersson と もうします。"
+D 0x89F6 0x8A43 articulos_de_los_cascos Tres: precio y letrero
+D 0x8A43 0x8A67 mensaje_8a43 "まことに すみません みせは つぶれて しまいました。"
+D 0x8AD8 0x8AF1 mensaje_8ad8 "どうも ありがとう ございました。"
+D 0x8D3B 0x8D5B mensaje_8d3b "セーブの ときは [Q]uit (セーブ)を"
+D 0x8D5B 0x8D69 mensaje_8d5b "おして ください。"
+D 0x8D69 0x8D6F mensaje_8d69 "GATE"
+D 0x8D6F 0x8D77 mensaje_8d6f "GATE >"
+D 0x8D77 0x8D7F mensaje_8d77 "< GATE"
+D 0x8D7F 0x8D99 mensaje_8d7f "まだ まちを でることは できません。"
+D 0x8D99 0x8DA4 mensaje_8d99 "PHYSICKER"
+D 0x8DA4 0x8DAB mensaje_8da4 "ARENA"
+D 0x8DAB 0x8DB4 mensaje_8dab "ARENA >"
+D 0x8DB4 0x8DBD mensaje_8db4 "< ARENA"
+D 0x8DBD 0x8DD4 mensaje_8dbd "まだ Arenaには はいれません。"
+D 0x8DD4 0x8DDE mensaje_8dd4 "MARKET >"
+D 0x8DDE 0x8DE8 mensaje_8dde "< MARKET"
+D 0x8DE8 0x8DF0 mensaje_8de8 "いどが"
+D 0x8DF0 0x8DFB mensaje_8df0 "むこうに みえる。"
+D 0x8DFB 0x8E05 mensaje_8dfb "THE WALL"
+D 0x8E05 0x8E0D mensaje_8e05 "TEMPLE"
+D 0x8E0D 0x8E25 mensaje_8e0d "まだ Templeには はいれません。"
+D 0x8E25 0x8E2F mensaje_8e25 "CEMETERY"
+D 0x8E2F 0x8E3D mensaje_8e2f "+ CEMETERY +"
+D 0x8E3D 0x8E45 mensaje_8e3d "DO NOT"
+D 0x8E45 0x8E4F mensaje_8e45 "ENTER !!"
+D 0x8E4F 0x8E55 mensaje_8e4f "JAIL"
+D 0x8E55 0x8E5B mensaje_8e55 "EXIT"
+D 0x8E5B 0x8E63 mensaje_8e5b "EXIT >"
+D 0x8E63 0x8E6B mensaje_8e63 "< EXIT"
+D 0x8E6B 0x8E74 mensaje_8e6b "CELL #1"
+D 0x8E74 0x8E7D mensaje_8e74 "CELL #2"
+D 0x8E7D 0x8E86 mensaje_8e7d "CELL #3"
+D 0x8E86 0x8E8F mensaje_8e86 "CELL #4"
+D 0x8E8F 0x8E9B mensaje_8e8f "UTSURO INN"
+D 0x8E9B 0x8EA4 mensaje_8e9b "ROOM #1"
+D 0x8EA4 0x8EAD mensaje_8ea4 "ROOM #2"
+D 0x8EAD 0x8EB6 mensaje_8ead "ROOM #3"
+D 0x8EB6 0x8EBF mensaje_8eb6 "ROOM #4"
+D 0x8EBF 0x8EC6 mensaje_8ebf "ARMOR"
+D 0x8EC6 0x8ECF mensaje_8ec6 "SHIELDS"
+D 0x8ECF 0x8ED8 mensaje_8ecf "WEAPONS"
+D 0x8ED8 0x8EDF mensaje_8ed8 "HELMS"
+D 0x8EDF 0x8EE7 mensaje_8edf "TAILOR"
+D 0x8EE7 0x8EED mensaje_8ee7 "BANK"
+D 0x8EED 0x8EFB mensaje_8eed "ARNOLD'S PUB"
+D 0x8EFB 0x8F07 mensaje_8efb "TOM'S GROG"
+D 0x8F07 0x8F0D mensaje_8f07 "GRUB"
+D 0x8F0D 0x8F16 mensaje_8f0d "SURGERY"
+D 0x8F16 0x8F24 mensaje_8f16 "EXAMINATIONS"
+D 0x8F24 0x8F2B mensaje_8f24 "DRUGS"
+D 0x8F2B 0x8F35 mensaje_8f2b "PATIENTS"
+D 0x8F35 0x8F43 mensaje_8f35 "いろ いっかいづつ.."
+D 0x8F43 0x8F4E mensaje_8f43 "うえに あがる"
+D 0x8F4E 0x8F5B mensaje_8f4e "かいだんが ある!"
+D 0x8F5B 0x8F65 mensaje_8f5b "したに おりる"
+D 0x8F65 0x8F72 mensaje_8f65 "かいだんが ある!"
+D 0x8F72 0x8F7C mensaje_8f72 "てんじょうに"
+D 0x8F7C 0x8F88 mensaje_8f7c "ぬけあなが ある!"
+D 0x8F88 0x8F90 mensaje_8f88 "じめんに"
+D 0x8F90 0x8F9C mensaje_8f90 "ぬけあなが ある!"
+D 0x8F9C 0x8FA6 mensaje_8f9c "てんじょうと"
+D 0x8FA6 0x8FAE mensaje_8fa6 "じめんに"
+D 0x8FAE 0x8FBA mensaje_8fae "ぬけあなが ある!"
+D 0x9025 0x9055 diagonales Seis trozos de raya inclinada
+D 0x9448 0x9456 un_paso_hacia Siete direcciones: una casilla al norte, al este, al sur o al oeste
+D 0x956B 0x9573 adorno_de_la_puerta Un cuadrado pequeno
+D 0x974A 0x9752 pico_del_fondo_A Para el ultimo muro
+D 0x9834 0x983C pico_del_fondo_B Para el ultimo muro
+D 0x9A1E 0x9A26 cuesta_A Un caracter en diagonal
+D 0x9A2B 0x9A33 cuesta_B Un caracter en diagonal
+D 0x9A38 0x9A40 cuesta_C Un caracter en diagonal
+D 0x9A45 0x9A4D cuesta_D Un caracter en diagonal
+D 0x9A9A 0x9B00 mensaje_9a9a "THE BLACK ONYX *** MENU *** [1] なかまを つくる [2] ウツロの まちへ いく"
+D 0x9B00 0x9B21 mensaje_9b00 "カセットの じゅんびを してください [RET]"
+D 0x9B21 0x9B3A mensaje_9b21 "もうひとり つくりますか ? [Y/N]"
+D 0x9C25 0x9C29 mensaje_9c25 un texto vacio
+D 0x9C29 0x9C43 mensaje_9c29 "は すでに います。 [ANY KEY]"
+D 0x9CDB 0x9CDF mensaje_9cdb un texto vacio
+D 0x9CDF 0x9D00 mensaje_9cdf "の データを セーブしますか ? [Y/N]"
+D 0x9D00 0x9D0B mensaje_9d00 "Saving"
+D 0x9E7F 0x9E87 raya_de_la_vida_2 El sprite que marca el final de la barra
+D 0x9F76 0x9F91 mensaje_9f76 "+++ ぜんめつ しました +++"
+D 0xA009 0xA013 donde_se_pone_cada_uno Cinco rutinas: segun cuantos sean
+D 0xA235 0xA236 mensaje_a235 un texto vacio
+D 0xA236 0xA23A mensaje_a236 un texto vacio
+D 0xA23A 0xA23F mensaje_a23a un texto vacio
+D 0xA29D 0xA2AB mensaje_a29d "Loading..."
+D 0xA2AB 0xA2B9 mensaje_a2ab "この データは"
+D 0xA2B9 0xA2C2 mensaje_a2b9 "の ものです。"
+D 0xA2C2 0xA2D9 mensaje_a2c2 "なかまに くわえますか ? [Y/N]"
+D 0xA2D9 0xA2DE mensaje_a2d9 un texto vacio
+D 0xA2DE 0xA2EA mensaje_a2de "は すでに います。"
+D 0xA2EA 0xA2F7 mensaje_a2ea "は ここには いません。"
+D 0xA2F7 0xA30E mensaje_a2f7 "もうひとり くわえますか ? [Y/N]"
+D 0xA30E 0xA32F mensaje_a30e "カセットの じゅんびを してください [RET]"
+D 0xA32F 0xA34A mensaje_a32f "ロード エラーです [ANY KEY]"
+D 0xA3CC 0xA3D6 mensaje_a3cc "NAME:"
+D 0xA485 0xA4A8 mensaje_a485 "なまえを いれて ください (10もじ まで)"
+D 0xA4A8 0xA4C2 mensaje_a4a8 "あたま と ふくを えらんで ください。"
+D 0xA4C2 0xA4D9 mensaje_a4c2 "これで いいですか ? [Y/N]"
+D 0xA689 0xA691 flecha El sprite con el que se escoge la cabeza
+D 0xA691 0xA911 cabezas_y_peinados Cuarenta
+D 0xA911 0xAA51 ropas Veinte
+D 0xAA51 0xAA91 manos_y_piernas Cuatro
+D 0xAA91 0xAB71 armaduras Siete, de dos caracteres
+D 0xAB71 0xABA1 cascos Tres
+D 0xABA1 0xAD51 armas Nueve, de tres caracteres
+D 0xAD51 0xADB1 escudos Tres, de dos caracteres
+D 0xADB1 0xAFF0 relleno Lo que quedo en la memoria
+D 0xAFF0 0xB000 firma_del_ensamblador "ASCII HSP Ver1.1". No la lee nadie
+D 0xB000 0xB800 muros Ocho pisos de 16 por 16: dos bits por lado, norte, este, sur y oeste
+D 0xB800 0xC000 que_hay_en_cada_casilla Los mismos: la mitad baja, que casilla es; la alta, quien espera. Se copia a E000h
+B 0x4010 ===== EL ARRANQUE Y EL MENU =====
+L 0x4010 inicio
+C 0x4010 lo mas alto de la memoria libre: la pila
+C 0x4014 en que ranura esta el cartucho
+C 0x4032 y su segunda mitad, tambien
+C 0x4035 a cero
+C 0x4036 1, al encender estaban apretadas las cifras del 0 al 7
+C 0x4039 FFh, katakana; 0, hiragana
+C 0x403C 1, han pasado por los seis colores en orden
+C 0x403F el color que llevan encima
+C 0x4042 cuantos son en el grupo
+C 0x4048 puede venir alguien
+C 0x404A 1, puede venir alguien; 0, en casa del medico
+C 0x404D uno de cada treinta y cinco pasos
+C 0x404F uno de cada cuantos pasos viene alguien
+C 0x4052 la velocidad de los mensajes
+C 0x4054 la velocidad de los mensajes
+C 0x4057 letras blancas
+C 0x4059 el color de las letras
+C 0x405C la fila de las cifras
+C 0x405D con las ocho apretadas a la vez, del 0 al 7...
+C 0x4063 ...se permite el truco de la 45ADh
+C 0x4065 1, al encender estaban apretadas las cifras del 0 al 7
+L 0x4068 portada
+C 0x4068 sin que se vea mientras se dibuja
+C 0x406B SCREEN 2, todo negro
+C 0x406E The Black Onyx, y las firmas
+C 0x4077 cualquier tecla
+C 0x407D lo que hay en cada casilla, a la RAM: se va a cambiar
+C 0x4080 quien espera en cada casilla, piso a piso; se va cambiando
+C 0x4086 2048 bytes
+L 0x4088 otra_vez_el_menu
+C 0x408B las cuatro ventanas
+L 0x408E a_la_ciudad
+C 0x408E no hay nadie: hay que cargar a alguien
+C 0x4091 no hay nadie
+C 0x4095 limpia el texto y los mensajes
+C 0x409B el primer byte es la fila
+C 0x40A4 RETURN
+C 0x40A8 la lee de la cinta y la mete en el grupo
+L 0x412F empieza_la_partida
+C 0x413D los muros, de sus colores
+C 0x4140 donde se grabo el primero
+C 0x4143 la X
+C 0x4146 las fichas del grupo, de cuarenta bytes
+C 0x4149 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x414C nombres, vidas y figuras
+C 0x414F a cero
+C 0x4150 que casilla es
+C 0x4153 cinco filas
+C 0x4159 el primer byte es la fila
+C 0x415C el ruido
+C 0x415F mas larga cuanto mas alto el numero
+C 0x4162 mas larga cuanto mas alto el numero
+L 0x4182 una_vuelta otra vuelta: dibuja y espera una tecla
+C 0x4182 techo, suelo y muros
+C 0x4185 a cero
+C 0x4186 1, hay pelea
+C 0x4189 1, aqui se puede subir
+C 0x418C 1, aqui se puede bajar
+C 0x418F 1, ya se ha empezado a pelear
+C 0x4192 con una puerta secreta al lado, la casilla no cuenta
+C 0x4195 no hay puerta secreta al lado
+C 0x4198 algo pasa en esta casilla
+C 0x419B no pasa nada aqui
+C 0x419F o alguien espera en ella
+C 0x41A2 no espera nadie
+C 0x41A5 el pozo, la joya o un bicho
+L 0x41AA encuentro_al_azar
+C 0x41AA 1, puede venir alguien; 0, en casa del medico
+C 0x41AD en casa del medico, no
+C 0x41B0 uno de cada cuantos pasos viene alguien
+C 0x41B4 A, un azar menor que C
+C 0x41B7 dos de esos numeros
+C 0x41B9 un encuentro
+L 0x41BC mira_el_teclado
+C 0x41BC 1, hay pelea
+C 0x41BF no hay pelea
+C 0x41C2 Attack, Run o Talk
+C 0x41C5 otra vuelta: dibuja y espera una tecla
+L 0x41C7 espera_una_tecla
+C 0x41C7 la fila de MAYUSCULAS
+C 0x41CC apretada, todo mas despacio
+L 0x41D9 espera_una_tecla_p1
+C 0x41D9 un momento
+L 0x41DC que_tecla
+C 0x41DE uno de cada cuantos pasos viene alguien
+C 0x41E4 de la S a la Z
+C 0x41E9 U: subir
+C 0x41ED T: la velocidad de los mensajes
+C 0x41F2 de la C a la J
+C 0x41F7 D: bajar
+C 0x41FB H: el dinero de cada uno
+C 0x4200 C: curar
+C 0x4205 de la K a la R
+C 0x420A Q: dejarlo
+C 0x420E la de la A y la B
+C 0x4213 A: otro del grupo, de la cinta
+C 0x4218 y cuatro a la vez: el truco
+C 0x421A si al encender estaban apretadas las ocho cifras: todos al maximo
+C 0x4225 0 adelante, 1 derecha, 2 media vuelta, 3 izquierda
+C 0x4227 hacia donde quiere ir
+C 0x422F hacia donde mira: norte, este, sur, oeste
+C 0x4233 hacia donde mira: norte, este, sur, oeste
+L 0x4236 otra_vuelta otra vuelta
+C 0x4236 otra vuelta: dibuja y espera una tecla
+L 0x4239 sube_un_piso
+C 0x4239 aqui no hay por donde
+C 0x423C no se puede subir
+C 0x423D otra vuelta
+C 0x423F el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x4242 en la ciudad
+C 0x4243 en la tienda se ven las cabezas; fuera, los cascos
+C 0x4246 de la ciudad se sube a la torre negra
+C 0x4249 en la tienda se ven las cabezas; fuera, los cascos
+C 0x424C el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+L 0x4252 baja_un_piso
+C 0x4252 aqui no hay por donde
+C 0x4255 no se puede bajar
+C 0x4256 otra vuelta
+C 0x4258 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x425B en la ciudad
+C 0x425C en la tienda se ven las cabezas; fuera, los cascos
+C 0x4262 en la tienda se ven las cabezas; fuera, los cascos
+C 0x4265 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+L 0x426B dejarlo
+C 0x426B en casa del medico, no
+C 0x426E en casa del medico, no
+C 0x426F otra vuelta
+C 0x4272 limpia el texto y los mensajes
+C 0x4278 el primer byte es la fila
+C 0x427B Z, si
+C 0x4280 uno a uno
+L 0x4283 sigue_o_no
+C 0x4283 limpia el texto y los mensajes
+C 0x4289 el primer byte es la fila
+C 0x428C Z, si
+C 0x428F otra vuelta
+L 0x42CA curar
+C 0x42CA limpia el texto y los mensajes
+C 0x42D0 el primer byte es la fila
+C 0x42D3 los nombres del grupo, y escoger uno
+C 0x42D9 cual del grupo
+C 0x42DC IX, los datos del numero A
+C 0x42DF sus pocimas: 0, ni frasco
+C 0x42E6 limpia el texto y los mensajes
+C 0x42EC el primer byte es la fila
+C 0x42EF los nombres del grupo, y escoger uno
+C 0x42F5 IX, los datos del numero A
+C 0x42F8 un byte
+C 0x42FF su vida
+C 0x4302 su vida
+C 0x4305 su vida, entera
+C 0x430A su vida, entera
+C 0x430D su vida
+L 0x4310 una_pocima_menos
+C 0x4310 cual del grupo
+C 0x4313 IX, los datos del numero A
+C 0x4316 sus pocimas: 0, ni frasco
+C 0x4319 nombres, vidas y figuras
+L 0x431C una_pocima_menos_p1
+C 0x431C otra vuelta
+L 0x431F no_tiene_pocima
+C 0x431F limpia el texto y los mensajes
+C 0x4325 el primer byte es la fila
+C 0x432B lo escribe
+C 0x4331 lo escribe
+C 0x4334 pone [ANY KEY] y espera una tecla
+L 0x4339 elige_a_uno A, del 1 al 5, o 0 si nadie
+C 0x433F n
+C 0x4343 N
+C 0x4347 "1"
+C 0x4349 A, del 1 al 5, o 0 si nadie
+C 0x434B "5"
+C 0x434D A, del 1 al 5, o 0 si nadie
+C 0x434F de la tecla al numero
+C 0x4352 cuantos son en el grupo
+C 0x4356 A, del 1 al 5, o 0 si nadie
+L 0x435A a_nadie
+L 0x435C quien_de_vosotros los nombres del grupo, y escoger uno
+C 0x435F el primer byte es la fila
+C 0x4362 cuantos son en el grupo
+L 0x4366 quien_de_vosotros_p1
+C 0x4367 cuantos son en el grupo
+C 0x436B del primero al ultimo
+C 0x436D IX, los datos del numero A
+C 0x4370 columna 120
+C 0x4378 lo escribe
+C 0x437C del numero a la tecla
+C 0x437E una letra, donde toque
+C 0x4384 lo escribe
+C 0x438A lo escribe
+C 0x4390 lo escribe
+C 0x4396 A, del 1 al 5, o 0 si nadie
+L 0x43EE velocidad_de_los_mensajes
+C 0x43EE limpia el texto y los mensajes
+C 0x43F4 el primer byte es la fila
+C 0x43F7 la velocidad de los mensajes
+C 0x43FA del numero a la tecla
+C 0x43FC una letra, donde toque
+C 0x4402 lo escribe
+L 0x4408 velocidad_de_los_mensajes_p1
+C 0x440B ¿":"?
+C 0x440F ¿"0"?
+C 0x4413 de la tecla al numero
+C 0x4415 la velocidad de los mensajes
+C 0x4418 otra vuelta
+L 0x4451 espera_de_lectura mas larga cuanto mas alto el numero
+C 0x4451 la velocidad de los mensajes
+C 0x4454 por 2
+L 0x4457 una_espera
+L 0x445A una_espera_p1
+C 0x445B hasta que HL llega a cero
+L 0x4462 dinero_de_cada_uno
+C 0x4462 limpia el texto y los mensajes
+C 0x4468 el primer byte es la fila
+C 0x446B cuantos son en el grupo
+L 0x4471 dinero_de_cada_uno_p1
+C 0x4473 IX, los datos del numero A
+C 0x4479 lo escribe
+C 0x447C columna 112
+C 0x4481 en cinco cifras
+C 0x4487 lo escribe
+C 0x4491 otra vuelta
+L 0x4494 escribe_su_dinero en cinco cifras
+C 0x4494 su dinero, byte bajo
+C 0x4497 su dinero, byte alto
+L 0x449A escribe_su_dinero_p1
+C 0x449C diez mil
+C 0x449F sin acarreo, para restar
+C 0x44A8 una letra, donde toque
+L 0x44AF escribe_su_dinero_p2
+C 0x44B1 una letra, donde toque
+L 0x44B5 escribe_su_dinero_p3
+C 0x44B5 BC, a cuatro cifras; con acarreo, si pasa de diez mil
+C 0x44BA los de delante, en blanco
+C 0x44BE los de delante, en blanco
+C 0x44C2 los de delante, en blanco
+C 0x44C6 una letra, donde toque
+C 0x44CC lo escribe
+L 0x44D0 cifra_sin_ceros los de delante, en blanco
+C 0x44D1 "0"
+C 0x44D9 en blanco
+L 0x44DD cifra_sin_ceros_p1
+L 0x44DF cifra_sin_ceros_p2
+C 0x44E0 una letra, donde toque
+L 0x44E4 espera_con_ANY
+C 0x44EA el primer byte es la fila
+C 0x44ED columna 200
+C 0x44F5 lo escribe
+L 0x4514 a_cifras BC, a cuatro cifras; con acarreo, si pasa de diez mil
+C 0x4516 menos diez mil
+C 0x4519 acarreo: no cabe en cuatro cifras
+L 0x4522 suma_potencias
+L 0x4523 suma_potencias_p1
+C 0x4523 ya no quedan bits
+L 0x452E suma_potencias_p2
+C 0x452E el bit mas bajo
+C 0x4534 en decimal
+C 0x4539 en decimal
+L 0x453E suma_potencias_p3
+L 0x4542 suma_potencias_p4
+L 0x4544 suma_potencias_p5
+C 0x4548 la cifra alta, abajo
+C 0x454C y a letra: 30h y la cifra
+C 0x4559 la otra
+L 0x4561 suma_potencias_p6
+C 0x4565 sin acarreo: ha cabido
+L 0x4567 suma_potencias_p7
+L 0x4587 uno_mas_al_grupo
+C 0x4587 cuantos son en el grupo
+C 0x458A ya son cinco
+C 0x458C otra vuelta
+C 0x458F limpia el texto y los mensajes
+C 0x4595 el primer byte es la fila
+C 0x4598 Z, si era RETURN
+C 0x459B otra vuelta
+C 0x459E la lee de la cinta y la mete en el grupo
+C 0x45A1 otra vuelta
+L 0x45A4 espera_RETURN Z, si era RETURN
+L 0x45AD el_truco si al encender estaban apretadas las ocho cifras: todos al maximo
+C 0x45AD sin eso, nada
+C 0x45B0 sin truco
+C 0x45B1 otra vuelta
+C 0x45B4 cuantos son en el grupo
+L 0x45B7 uno_al_maximo
+C 0x45B8 IX, los datos del numero A
+C 0x45BB a un punto de subir de nivel
+C 0x45BF cien de fuerza
+C 0x45C3 cien de vida
+C 0x45C7 su vida
+C 0x45CB el hacha de guerra
+C 0x45CF su cabeza
+C 0x45D3 la mejor armadura
+C 0x45D7 su escudo
+C 0x45DB quince mil monedas
+C 0x45DF su dinero, byte alto
+C 0x45E3 cien de destreza
+C 0x45EB las figuras, como van vestidas ahora
+C 0x45EE casco, escudo y dos veces la armadura
+C 0x45F1 otra vuelta
+B 0x45F4 ===== ANDAR =====
+L 0x45F4 adelante
+C 0x45F4 lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+C 0x45F7 puerta secreta: lleva a otro sitio
+C 0x45FB un muro
+C 0x45FF lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+C 0x4602 tiene el paso libre
+C 0x4607 uno de cada cuantos pasos viene alguien
+C 0x460A el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x460D en el laberinto de colores...
+C 0x4611 ...hay que llevar el negro encima
+C 0x4614 lleva el negro
+L 0x4617 anda
+C 0x4617 X e Y, una casilla adelante
+L 0x461C anda_y_ya
+C 0x461C X e Y, una casilla adelante
+C 0x461F otra vuelta: dibuja y espera una tecla
+L 0x4622 con_el_negro
+C 0x4622 y haber pasado por los seis colores en orden
+C 0x4625 aun no los ha pasado en orden
+L 0x4628 no_se_puede
+C 0x4628 limpia el texto y los mensajes
+C 0x462B el ruido
+C 0x4631 centrado, dentro de la vista
+C 0x4634 un momento
+C 0x4637 mas larga cuanto mas alto el numero
+C 0x463A otra vuelta: dibuja y espera una tecla
+L 0x4647 un_paso X e Y, una casilla adelante
+C 0x464A hacia donde mira: norte, este, sur, oeste
+C 0x4652 la X
+C 0x4656 la X
+C 0x465E la Y
+C 0x4662 la Y
+L 0x4666 por_la_puerta_secreta la casilla dice a donde
+C 0x4666 quien espera en esta casilla
+C 0x4669 la X
+C 0x466C que casilla es
+C 0x466F la Y
+C 0x4672 otra vuelta: dibuja y espera una tecla
+L 0x467D cambia_de_piso
+C 0x467D el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x4686 el que toca
+C 0x4688 entre cuantas clases de bicho se sortea
+C 0x468B el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x468E el laberinto de colores
+C 0x4692 los muros, de sus colores
+C 0x4695 otra vuelta: dibuja y espera una tecla
+L 0x4698 piso_de_los_colores
+C 0x4698 los seis ultimos colores por los que han pasado
+C 0x469B los seis ultimos colores por los que han pasado
+C 0x469E los cinco ultimos, uno mas atras
+C 0x46A3 que casilla es
+C 0x46A6 y el de ahora
+C 0x46A8 los seis ultimos colores por los que han pasado
+C 0x46AB que casilla es
+C 0x46AE es un color
+C 0x46B2 limpia el texto y los mensajes
+C 0x46B8 el primer byte es la fila
+C 0x46BB el nombre del color
+C 0x46BE lo escribe
+C 0x46C1 el ruido
+C 0x46C4 pone [ANY KEY] y espera una tecla
+L 0x46C7 piso_de_los_colores_p1
+C 0x46C7 si los seis ultimos son los buenos, del reves
+C 0x46CA el color que llevan encima
+C 0x46CD el color de los muros de frente
+C 0x46D0 el color de los muros de lado, en el laberinto
+C 0x46D3 el color de los muros de lado
+C 0x46D6 a cero
+C 0x46D7 el color de las puertas
+C 0x46DA otra vuelta: dibuja y espera una tecla
+L 0x46EC mira_el_orden si los seis ultimos son los buenos, del reves
+C 0x46EC rojo, morado, verde, azul, amarillo y blanco
+C 0x46EE los seis ultimos colores por los que han pasado
+L 0x46F1 mira_el_orden_p1
+C 0x46F1 los seis ultimos colores por los que han pasado
+C 0x46F8 ya puede pasar
+C 0x46FA 1, han pasado por los seis colores en orden
+C 0x46FD treinta golpes
+L 0x4701 suena_mucho treinta golpes
+C 0x4701 30 veces
+L 0x4703 suena_mucho_p1
+C 0x4704 el ruido
+C 0x4707 0 veces
+L 0x4709 suena_mucho_p2
+L 0x470F colores_de_siempre los muros, de sus colores
+C 0x4712 el color de los muros de frente
+C 0x4718 4 bytes
+L 0x471F letrero_en_el_dibujo centrado, dentro de la vista
+L 0x4724 letrero_en_el_dibujo_p1
+C 0x4728 ocho puntos por letra
+L 0x4730 letrero_en_el_dibujo_p2
+C 0x4730 entre 2
+C 0x473E los bits altos, abajo
+L 0x474C escribe_hasta_el_cero
+C 0x474F una letra, donde toque
+L 0x4755 espera_corta un momento
+L 0x475A espera_corta_p1
+C 0x475B hasta cero
+L 0x476A ensena_el_sitio escribe X, Y, Z, D y T: no lo llama nadie
+C 0x476E columna 32
+C 0x4777 "X"
+C 0x4779 una letra, donde toque
+C 0x477C escribe ":"
+C 0x477F la X
+C 0x4782 solo para el que ensena el sitio, que no lo llama nadie
+C 0x4785 escribe un espacio
+C 0x4788 "Y"
+C 0x478A una letra, donde toque
+C 0x478D escribe ":"
+C 0x4790 la Y
+C 0x4793 solo para el que ensena el sitio, que no lo llama nadie
+C 0x4796 escribe un espacio
+C 0x4799 "Z": el piso
+C 0x479B una letra, donde toque
+C 0x479E escribe ":"
+C 0x47A1 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x47A4 solo para el que ensena el sitio, que no lo llama nadie
+C 0x47A7 escribe un espacio
+C 0x47AA "D": hacia donde mira
+C 0x47AC una letra, donde toque
+C 0x47AF escribe ":"
+C 0x47B2 hacia donde mira: norte, este, sur, oeste
+C 0x47B5 solo para el que ensena el sitio, que no lo llama nadie
+C 0x47B8 escribe un espacio
+C 0x47BB "T": que casilla es
+C 0x47BD una letra, donde toque
+C 0x47C0 escribe ":"
+C 0x47C3 quien espera en esta casilla
+C 0x47C6 solo para el que ensena el sitio, que no lo llama nadie
+L 0x47CE dos_puntos escribe ":"
+C 0x47D0 una letra, donde toque
+L 0x47D4 un_hueco escribe un espacio
+C 0x47D6 una letra, donde toque
+L 0x47DA dibuja_el_rotulo The Black Onyx, y las firmas
+C 0x47DA la tabla de los dibujos de los caracteres
+C 0x47DD fila 7, punto 40
+C 0x47ED B columnas de C caracteres
+C 0x47F2 tres filas mas abajo
+C 0x47FD B columnas de C caracteres
+C 0x4802 fila 1, punto 88
+C 0x480D B columnas de C caracteres
+C 0x4811 fila 3, punto 120
+C 0x481C B columnas de C caracteres
+C 0x4822 el primer byte es la fila
+B 0x4DDD ===== LOS ENCUENTROS =====
+L 0x4DDD azar_hasta_C A, un azar menor que C
+C 0x4DE0 un byte
+C 0x4DE6 HL, A por E
+L 0x4DEE azar_mas_C A, un azar menor que C, mas C
+C 0x4DEE A, un azar menor que C
+L 0x4DF3 quien_espera_aqui el pozo, la joya o un bicho
+C 0x4DF3 que casilla es
+C 0x4DF6 donde esta en el mapa
+C 0x4DFE quien espera en esta casilla
+C 0x4E01 el kraken
+C 0x4E06 la torre negra
+C 0x4E0A cuantos son en el grupo
+L 0x4E0E mira_si_ya_lo_vio
+C 0x4E0F cuantos son en el grupo
+C 0x4E13 del primero al ultimo
+C 0x4E14 IX, los datos del numero A
+C 0x4E18 1, ya ha visto la joya
+C 0x4E21 treinta golpes
+C 0x4E24 limpia el texto y los mensajes
+C 0x4E2A el primer byte es la fila
+L 0x4E30 espera_a_que_lo_lea
+C 0x4E37 cuantos son en el grupo
+L 0x4E3B premio_de_la_joya dos niveles mas para cada uno, una sola vez
+C 0x4E3C cuantos son en el grupo
+C 0x4E40 del primero al ultimo
+C 0x4E41 IX, los datos del numero A
+C 0x4E44 1, ya ha visto la joya
+C 0x4E48 su nivel
+C 0x4E4B hasta 8 de vida y de destreza, y hasta 4 de fuerza
+C 0x4E51 cinco filas
+L 0x4E57 bicho_fijo
+C 0x4E57 del 0 al 99
+C 0x4E59 A, un azar menor que C
+C 0x4E5C treinta de cada cien veces, no esta
+L 0x4E61 viene_alguien un encuentro
+C 0x4E61 a cero
+C 0x4E62 por que asalto va
+C 0x4E65 dos ruidos
+C 0x4E6B el primer byte es la fila
+C 0x4E6E mas larga cuanto mas alto el numero
+C 0x4E71 limpia el texto y los mensajes
+C 0x4E74 del 0 al 100
+C 0x4E76 A, un azar menor que C
+C 0x4E7C entre cuantas clases de bicho se sortea
+L 0x4E81 cual_viene
+C 0x4E81 entre cuantas clases de bicho se sortea
+C 0x4E85 del primero al ultimo
+L 0x4E91 cuantos_vienen
+C 0x4E91 el que toque, segun el piso
+C 0x4E94 que bicho es; 0, gente
+C 0x4E98 uno o mas, con su nombre
+C 0x4EA0 A, un azar menor que C, mas C
+L 0x4EA3 monta_el_grupo
+C 0x4EA3 cuantos son ellos
+C 0x4EA6 cinco a la vista, como mucho
+L 0x4EAC monta_el_grupo_p1
+C 0x4EAC cuantos de ellos se ven
+C 0x4EB4 el numero A de los siete
+C 0x4EB7 lo faciles que son de asustar
+C 0x4EBC el numero A de los siete
+C 0x4EBF lo que llevan: 0 nada, 1 oro, 2 y armas, 3 todo, 4 el manto
+C 0x4EC2 cuantos son ellos
+L 0x4EC6 nombra_a_uno
+C 0x4EC7 cuantos son ellos
+C 0x4ECC las fichas de ellos empiezan en la seis
+C 0x4ECD IX, los datos del numero A
+C 0x4ED0 el nombre del bicho
+L 0x4ED3 nombra_a_uno_p1
+C 0x4ED7 su nombre
+L 0x4EDF nombra_a_uno_p2
+C 0x4EDF su nombre
+C 0x4EE4 cuantos son ellos
+C 0x4EE7 es uno solo
+C 0x4EEB A, B, C...
+C 0x4EF0 su nombre
+L 0x4EF3 nombra_a_uno_p3
+C 0x4EF5 su nombre
+C 0x4EFE la vida de todos ellos, al empezar
+C 0x4F01 cuantos son ellos
+L 0x4F05 numeros_de_uno vida, destreza, fuerza, arma y defensa, al azar
+C 0x4F06 cuantos son ellos
+C 0x4F0B las fichas de ellos empiezan en la seis
+C 0x4F0C IX, los datos del numero A
+C 0x4F11 el numero A de los siete
+C 0x4F15 A, un azar menor que C, mas C
+C 0x4F19 su vida, entera
+C 0x4F1C su vida
+C 0x4F22 la vida de todos ellos, al empezar
+C 0x4F26 la vida de todos ellos, al empezar
+C 0x4F2B el numero A de los siete
+C 0x4F2F A, un azar menor que C, mas C
+C 0x4F33 su destreza
+C 0x4F38 el numero A de los siete
+C 0x4F3C A, un azar menor que C, mas C
+C 0x4F40 su fuerza
+C 0x4F45 el numero A de los siete
+C 0x4F48 su arma
+C 0x4F4D el numero A de los siete
+C 0x4F50 su defensa
+C 0x4F56 la vida de todos ellos, al empezar
+C 0x4F59 la vida que les queda
+L 0x4F5C empieza_la_pelea
+C 0x4F62 la vida de los tuyos
+C 0x4F65 cuantos son en el grupo
+L 0x4F69 suma_la_vida_de_los_tuyos
+C 0x4F6A cuantos son en el grupo
+C 0x4F6E del primero al ultimo
+C 0x4F6F IX, los datos del numero A
+C 0x4F72 su vida
+C 0x4F77 la vida de los tuyos
+C 0x4F7B la vida de los tuyos
+C 0x4F83 1, hay pelea
+L 0x4F86 no_hay_nadie
+L 0x4F87 viene_gente uno o mas, con su nombre
+C 0x4F89 cuantos son ellos
+C 0x4F8E lo que llevan: 0 nada, 1 oro, 2 y armas, 3 todo, 4 el manto
+C 0x4F91 un byte
+C 0x4F96 distinto de cero, no quieren hablar
+L 0x4F99 uno_mas
+C 0x4F99 un byte
+C 0x4FA1 cuantos son ellos
+C 0x4FA5 cuantos son ellos
+L 0x4FAC uno_mas_p1
+C 0x4FAC cuantos son ellos
+C 0x4FAF cuantos de ellos se ven
+L 0x4FB3 inventa_a_una_persona nombre, cabeza, ropa, nivel y numeros
+C 0x4FB4 cuantos son ellos
+C 0x4FB9 las fichas de ellos empiezan en la seis
+C 0x4FBA IX, los datos del numero A
+C 0x4FC0 cuarenta bytes
+L 0x4FC2 inventa_a_una_persona_p1
+C 0x4FC7 de dos a cuatro silabas
+C 0x4FCA del 0 al 2
+C 0x4FCC A, un azar menor que C
+C 0x4FD0 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+L 0x4FDB inventa_a_una_persona_p2
+L 0x4FDD inventa_a_una_persona_p3
+C 0x4FDD su nivel
+C 0x4FE0 del 0 al 149
+C 0x4FE2 A, un azar menor que C
+C 0x4FE5 su experiencia
+C 0x4FE8 del 0 al 59
+C 0x4FEA A, un azar menor que C
+C 0x4FED su dinero, byte bajo
+C 0x4FF0 del 0 al 49
+C 0x4FF2 A, un azar menor que C
+C 0x4FF6 su nivel
+C 0x4FF9 HL, A por E
+C 0x4FFC su dinero, byte bajo
+C 0x5002 su dinero, byte bajo
+C 0x5005 su dinero, byte alto
+C 0x500A el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x5010 B veces un azar hasta C
+C 0x5014 su vida, entera
+C 0x5017 su vida
+C 0x501C B veces un azar hasta C
+C 0x5020 su destreza
+C 0x5026 B veces un azar hasta C
+C 0x502A su fuerza
+C 0x502E su arma
+C 0x5031 su defensa
+C 0x5034 del 0 al 19
+C 0x5036 A, un azar menor que C
+C 0x5039 su cabeza
+C 0x503C su casco
+C 0x503F del 0 al 5
+C 0x5041 A, un azar menor que C
+C 0x5047 del 0 al 4
+C 0x5049 A, un azar menor que C
+C 0x504D su armadura
+L 0x5052 inventa_a_una_persona_p4
+C 0x5053 su armadura
+C 0x5056 del 0 al 9
+C 0x5058 A, un azar menor que C
+C 0x505B su ropa
+L 0x505E inventa_a_una_persona_p5
+C 0x505F su escudo
+C 0x5064 nombre, cabeza, ropa, nivel y numeros
+C 0x5069 lo faciles que son de asustar
+C 0x506C del 0 al 19
+C 0x506E A, un azar menor que C
+C 0x5074 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x5077 en la ciudad
+L 0x507A suma_la_vida_de_ellos
+C 0x507D la vida de todos ellos, al empezar
+C 0x5080 cuantos son ellos
+L 0x5084 suma_la_vida_de_ellos_p1
+C 0x5085 cuantos son ellos
+C 0x508A las fichas de ellos empiezan en la seis
+C 0x508B IX, los datos del numero A
+C 0x508E su vida, entera
+C 0x5094 la vida de todos ellos, al empezar
+C 0x5098 la vida de todos ellos, al empezar
+C 0x50A0 1, hay pelea
+C 0x50A3 la vida de todos ellos, al empezar
+C 0x50A6 la vida que les queda
+L 0x50AC gente_armada
+C 0x50AC cuantos son ellos
+L 0x50B0 arma_a_uno arma, escudo, casco y armadura, segun su nivel
+C 0x50B1 cuantos son ellos
+C 0x50B6 las fichas de ellos empiezan en la seis
+C 0x50B7 IX, los datos del numero A
+C 0x50BA del 0 al 8
+C 0x50BC A, un azar menor que C
+C 0x50BF su destreza
+C 0x50C2 su destreza
+C 0x50C5 A, un azar menor que C
+C 0x50C8 su fuerza
+C 0x50CB su fuerza
+C 0x50CE del 0 al 2
+C 0x50D0 A, un azar menor que C
+C 0x50D7 su nivel
+L 0x50E0 arma_a_uno_p1
+C 0x50E0 su arma
+C 0x50E3 lanza
+C 0x50E7 mandoble
+C 0x50EB o hacha: sin escudo
+C 0x50F1 su nivel
+C 0x50F5 A, un azar menor que C
+L 0x50FE arma_a_uno_p2
+C 0x50FE su escudo
+C 0x5101 su defensa
+C 0x5104 su defensa
+L 0x5107 arma_a_uno_p3
+C 0x5107 su nivel
+C 0x510B A, un azar menor que C
+C 0x5113 C, HL entre A
+L 0x511C arma_a_uno_p4
+L 0x5121 arma_a_uno_p5
+C 0x5121 su casco
+C 0x5124 del 0 al 3
+C 0x5126 A, un azar menor que C
+C 0x512A su nivel
+C 0x5131 ¿es cero?
+L 0x5133 arma_a_uno_p6
+L 0x5139 arma_a_uno_p7
+C 0x5139 por 2
+C 0x513A su defensa
+C 0x513D su defensa
+C 0x5140 entre 2
+L 0x5148 arma_a_uno_p8
+C 0x5148 su armadura
+C 0x514D arma, escudo, casco y armadura, segun su nivel
+C 0x5152 lo faciles que son de asustar
+C 0x5155 del 0 al 19
+C 0x5157 A, un azar menor que C
+L 0x5160 arma_a_uno_p9
+C 0x5160 del 0 al 3
+C 0x5162 A, un azar menor que C
+C 0x5168 cuantos son ellos
+L 0x516C mas_fuertes
+C 0x516D cuantos son ellos
+C 0x5172 las fichas de ellos empiezan en la seis
+C 0x5173 IX, los datos del numero A
+C 0x5176 su destreza
+C 0x5179 por doce y entre diez
+C 0x517C su destreza
+C 0x517F su fuerza
+C 0x5182 por doce y entre diez
+C 0x5185 su destreza
+C 0x518D lo faciles que son de asustar
+L 0x5193 gente_hostil
+C 0x5193 cuantos son ellos
+L 0x5197 mas_debiles
+C 0x5198 cuantos son ellos
+C 0x519D las fichas de ellos empiezan en la seis
+C 0x519E IX, los datos del numero A
+C 0x51A1 su destreza
+C 0x51A6 HL, A por E
+C 0x51AB C, HL entre A
+C 0x51AF su destreza
+C 0x51B2 su fuerza
+C 0x51B5 por doce y entre diez
+C 0x51B8 su fuerza
+C 0x51BE a cero
+C 0x51BF lo faciles que son de asustar
+C 0x51C4 distinto de cero, no quieren hablar
+L 0x51CA un_poco_mas por doce y entre diez
+C 0x51CC HL, A por E
+C 0x51D1 C, HL entre A
+L 0x51D6 inventa_un_nombre de dos a cuatro silabas
+C 0x51D6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x51D9 una de cada tres, acabado en "son"
+C 0x51DB A, un azar menor que C
+L 0x51E1 otra_silaba
+C 0x51E1 una de veintiuna
+C 0x51E4 a, i, u, e, o
+C 0x51E9 del 0 al 2
+C 0x51EB A, un azar menor que C
+C 0x51EF le pone "son"
+C 0x51F6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x51F9 una ficha suelta: la que se hace, se carga o se guarda
+C 0x51FA la primera, mayuscula
+C 0x51FC su nombre
+L 0x5202 otra_silaba_p1
+C 0x5203 su nombre
+L 0x520F acaba_en_son le pone "son"
+C 0x5210 "s"
+C 0x5214 "o"
+C 0x5218 "n"
+L 0x521D una_vocal a, i, u, e, o
+C 0x521E del 0 al 4
+C 0x5220 A, un azar menor que C
+C 0x5229 el que toca
+L 0x5235 una_consonante una de veintiuna
+C 0x5236 del 0 al 20
+C 0x5238 A, un azar menor que C
+C 0x5241 el que toca
+L 0x525C suma_de_azares B veces un azar hasta C
+L 0x525E suma_de_azares_p1
+C 0x525E A, un azar menor que C
+L 0x5266 el_kraken
+C 0x5268 que bicho es; 0, gente
+L 0x5270 dos_golpes dos ruidos
+C 0x5274 el ruido
+L 0x527A dos_golpes_p1
+C 0x527F el ruido
+L 0x5287 un_golpe el ruido
+C 0x5287 tono de la voz A, parte fina
+C 0x528E tono de la voz A, parte gruesa
+C 0x5295 que voces suenan, y cual lleva ruido
+C 0x529C volumen de la voz A
+C 0x52A3 forma de la envolvente
+L 0x52AD un_golpe_p1
+C 0x52B2 que voces suenan, y cual lleva ruido
+B 0x52BA ===== LA PELEA =====
+L 0x52BA pelea Attack, Run o Talk
+C 0x52BA cuantos son en el grupo
+C 0x52BE cuantos son ellos
+C 0x52C2 cuantos son entre todos
+C 0x52C5 cuantos son ellos
+C 0x52CA cuantos son ellos, mas cinco
+C 0x52CD a cero
+C 0x52CE 1, los tuyos no pegan en este asalto
+C 0x52D1 cinco filas
+C 0x52D7 el primer byte es la fila
+L 0x52DA que_hace
+C 0x52E0 A
+C 0x52E2 otro asalto
+C 0x52E5 ¿"a"?
+C 0x52E7 otro asalto
+C 0x52EA T
+C 0x52EC solo con gente, y si no se ha empezado a pelear
+C 0x52EF ¿"t"?
+C 0x52F1 solo con gente, y si no se ha empezado a pelear
+C 0x52F4 R
+C 0x52F6 hacia un lado al azar
+C 0x52F9 ¿"r"?
+C 0x52FB hacia un lado al azar
+L 0x5300 hablar solo con gente, y si no se ha empezado a pelear
+C 0x5300 1, ya se ha empezado a pelear
+C 0x5304 estos no quieren hablar
+C 0x5309 que bicho es; 0, gente
+C 0x5311 cinco filas
+C 0x5314 cuantos son ellos
+C 0x5318 cuantos son en el grupo
+C 0x531C no caben en el grupo
+C 0x5323 el primer byte es la fila
+C 0x5326 pone [ANY KEY] y espera una tecla
+L 0x532A que_le_dice
+C 0x532D el primer byte es la fila
+L 0x5333 tecla_de_hablar
+C 0x5336 J: que vengan
+C 0x5338 sus datos, detras de los tuyos
+C 0x533B ¿"j"?
+C 0x533D sus datos, detras de los tuyos
+C 0x5340 G: adios
+C 0x5343 ¿"g"?
+C 0x5346 Y: la bolsa o la vida
+C 0x5348 otro asalto
+C 0x534B ¿"y"?
+C 0x534D otro asalto
+L 0x53CA se_unen sus datos, detras de los tuyos
+C 0x53CA cuantos son en el grupo
+C 0x53CE IX, los datos del numero A
+C 0x53D5 IX, los datos del numero A
+C 0x53E0 cuantos son ellos
+L 0x53E3 se_unen_p1
+C 0x53ED cuantos son en el grupo
+C 0x53F1 cuantos son ellos
+C 0x53F5 cuantos son en el grupo
+C 0x53F8 nombres, vidas y figuras
+L 0x53FC huir hacia un lado al azar
+C 0x53FC cinco filas
+C 0x53FF del 0 al 2
+C 0x5401 A, un azar menor que C
+C 0x5404 hacia donde mira: norte, este, sur, oeste
+C 0x540A 1, hay una puerta secreta al lado
+C 0x540D no hay puerta secreta al lado
+C 0x5411 lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+C 0x5414 tiene el paso libre
+C 0x5417 una de cada veinte veces, no
+C 0x5419 A, un azar menor que C
+C 0x5423 el primer byte es la fila
+C 0x5426 mas larga cuanto mas alto el numero
+C 0x5429 X e Y, una casilla adelante
+C 0x542C limpia el texto y los mensajes
+L 0x5469 no_puede_huir
+C 0x5469 dos ruidos
+C 0x546F el primer byte es la fila
+C 0x5472 mas larga cuanto mas alto el numero
+L 0x5475 pierde_el_turno
+C 0x5477 1, los tuyos no pegan en este asalto
+L 0x547A un_asalto otro asalto
+C 0x547A cinco filas
+C 0x547D por que asalto va
+C 0x5481 por que asalto va
+C 0x5484 a los diez asaltos, o...
+C 0x5488 la vida de los tuyos
+C 0x548B ...si quedan pocos y los tuyos son mas fuertes
+C 0x548D C, HL entre A
+C 0x5491 lo faciles que son de asustar
+C 0x5494 HL, A por E
+C 0x5498 la vida que les queda
+C 0x549B sin acarreo, para restar
+L 0x54A0 se_van
+C 0x54A3 el primer byte es la fila
+C 0x54A6 mas larga cuanto mas alto el numero
+L 0x54BD reparte_los_golpes
+C 0x54C0 el primer byte es la fila
+C 0x54C3 mas larga cuanto mas alto el numero
+C 0x54C6 a quien pega cada uno, o su destreza
+C 0x54C9 5 veces
+L 0x54CC reparte_los_golpes_p1
+C 0x54CC a quien pega cada uno, o su destreza
+C 0x54D0 a quien pega cada uno, o su destreza
+C 0x54D3 cuantos son en el grupo
+L 0x54D7 apunta_la_destreza_tuya
+C 0x54D9 cuantos son en el grupo
+C 0x54DD del primero al ultimo
+C 0x54DE IX, los datos del numero A
+C 0x54E1 su destreza
+C 0x54EA a quien pega cada uno, o su destreza
+C 0x54ED cuantos son ellos
+L 0x54F1 apunta_la_de_ellos
+C 0x54F3 cuantos son ellos
+C 0x54F8 las fichas de ellos empiezan en la seis
+C 0x54F9 IX, los datos del numero A
+C 0x54FC su destreza
+C 0x5505 cuantos son entre todos
+L 0x5509 orden_de_golpear el mas diestro, primero
+C 0x550A a cero
+C 0x550B la destreza mas alta
+C 0x550E cuantos son ellos, mas cinco
+L 0x5512 busca_el_mayor
+C 0x5512 cuantos son ellos, mas cinco
+C 0x5516 A, a quien pega el numero A
+C 0x551A la destreza mas alta
+C 0x5520 cuantos son ellos, mas cinco
+C 0x5524 de quien es
+L 0x5528 busca_el_mayor_p1
+C 0x5528 la destreza mas alta
+C 0x552D de quien es
+C 0x5532 A, a quien pega el numero C
+C 0x5536 cuantos son entre todos
+C 0x553D en que orden pegan
+C 0x5540 el de ese
+C 0x5541 de quien es
+C 0x5544 en que orden pegan
+C 0x5547 cuantos son ellos
+L 0x554B a_quien_pega_cada_bicho
+C 0x554B cuantos son en el grupo
+C 0x554F A, un azar menor que C
+C 0x5552 a quien pega cada uno, o su destreza
+C 0x5560 5 veces
+C 0x5562 a quien pega cada uno, o su destreza
+C 0x5565 FFh: si
+L 0x5567 a_quien_pega_cada_bicho_p1
+C 0x5567 a quien pega cada uno, o su destreza
+C 0x556B cinco filas
+C 0x556E 1, los tuyos no pegan en este asalto
+C 0x5571 este asalto no pegan
+C 0x5575 cuantos son ellos
+C 0x5578 es uno solo
+C 0x557C cuantos son en el grupo
+C 0x5582 a quien pega cada uno, o su destreza
+L 0x5585 a_por_el_unico
+C 0x5585 a quien pega cada uno, o su destreza
+L 0x558B pregunta_a_quien
+C 0x558B cuantos son en el grupo
+L 0x558F pregunta_a_uno
+C 0x5590 cinco filas
+C 0x5596 el primer byte es la fila
+C 0x559B cuantos son en el grupo
+C 0x559F del primero al ultimo
+C 0x55A0 IX, los datos del numero A
+C 0x55A6 lo escribe
+C 0x55AC lo escribe
+C 0x55B8 cuantos son en el grupo
+C 0x55C0 A, a quien pega el numero C
+L 0x55C6 golpean_todos
+C 0x55C6 cuantos son entre todos
+L 0x55CA golpea_uno
+C 0x55CB cuantos son entre todos
+C 0x55CF A, quien pega en ese turno
+C 0x55D6 quien pega
+C 0x55D9 A, a quien pega el numero A
+C 0x55E0 a quien le pegan
+C 0x55E3 uno pega a otro
+L 0x55E6 golpea_uno_p1
+C 0x55E7 cuantos son ellos
+C 0x55EA ya no queda ninguno
+C 0x55EF blanco
+C 0x55F1 el color de las letras
+C 0x55F6 1, ya se ha empezado a pelear
+C 0x55F9 Attack, Run o Talk
+L 0x55FC fin_de_la_pelea
+C 0x55FC diez filas de doce caracteres
+C 0x55FF limpia el texto y los mensajes
+C 0x5602 cuantos son en el grupo
+L 0x5606 reparte_la_experiencia
+C 0x5607 cuantos son en el grupo
+C 0x560B del primero al ultimo
+C 0x560C IX, los datos del numero A
+C 0x560F la vida de todos ellos, al empezar
+C 0x5612 la vida que les queda
+C 0x5616 sin acarreo, para restar
+C 0x561A su nivel
+C 0x561D cada nivel cuesta el doble, hasta el septimo
+L 0x5623 reparte_la_experiencia_p1
+L 0x5625 reparte_la_experiencia_p2
+C 0x562C C, HL entre A
+C 0x5630 su experiencia
+C 0x5635 su experiencia
+C 0x5638 ciento ochenta: un nivel
+C 0x563A hasta 8 de vida y de destreza, y hasta 4 de fuerza
+L 0x563D reparte_la_experiencia_p3
+C 0x5640 solo lo lleva el bicho 29
+L 0x5643 reparte_la_experiencia_p4
+C 0x5643 hasta 8 de vida y de destreza, y hasta 4 de fuerza
+L 0x5648 sube_de_nivel hasta 8 de vida y de destreza, y hasta 4 de fuerza
+C 0x5648 cinco filas
+C 0x564B del 0 al 7
+C 0x564D A, un azar menor que C
+C 0x5652 su vida
+C 0x5655 su vida
+C 0x5659 su vida, entera
+C 0x565C su vida, entera
+C 0x565F del 0 al 7
+C 0x5661 A, un azar menor que C
+C 0x5665 su destreza
+C 0x5668 su destreza
+C 0x566B del 0 al 3
+C 0x566D A, un azar menor que C
+C 0x5671 su fuerza
+C 0x5674 su fuerza
+C 0x5677 su nivel
+C 0x567B su experiencia
+C 0x567E dos ruidos
+C 0x5684 el primer byte es la fila
+C 0x568A lo escribe
+C 0x5690 lo escribe
+C 0x5693 su nivel
+C 0x569C lo escribe
+C 0x569F las diez filas de los nombres
+C 0x56A2 nombres, vidas y figuras
+C 0x56A5 pone [ANY KEY] y espera una tecla
+L 0x56DB el_manto_magico solo lo lleva el bicho 29
+C 0x56DB cinco filas
+C 0x56DE lo que llevan: 0 nada, 1 oro, 2 y armas, 3 todo, 4 el manto
+C 0x56E1 el manto
+C 0x56E6 el ruido
+C 0x56EC el primer byte es la fila
+C 0x56EF pone [ANY KEY] y espera una tecla
+C 0x56F2 cinco filas
+C 0x56F5 A, quien
+C 0x56FC IX, los datos del numero A
+C 0x56FF no se le ve el cuerpo
+C 0x5703 su casco
+C 0x5707 del 0 al 9
+C 0x5709 A, un azar menor que C
+C 0x570D lo buena que es su armadura
+C 0x5710 lo buena que es su armadura
+C 0x5713 su defensa
+C 0x5717 se acabo
+L 0x571A quien_se_lo_pone A, quien
+C 0x571D el primer byte es la fila
+C 0x5720 los nombres del grupo, y escoger uno
+L 0x5767 reparte_el_oro
+C 0x5767 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x576A en la ciudad
+C 0x576B se acabo
+C 0x576E quien espera en esta casilla
+C 0x5771 no espera nadie
+C 0x5772 se acabo
+C 0x5775 lo que llevan: 0 nada, 1 oro, 2 y armas, 3 todo, 4 el manto
+C 0x5778 no llevan nada
+C 0x5779 se acabo
+C 0x5781 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+L 0x5786 reparte_el_oro_p1
+C 0x5786 en la ciudad
+L 0x578E reparte_el_oro_p2
+C 0x578F A, un azar menor que C, mas C
+C 0x5798 cuantos son en el grupo
+C 0x579B C, HL entre A
+C 0x579E A, un azar menor que C, mas C
+C 0x57A3 HL, A por E
+C 0x57A6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x57AE cinco filas
+C 0x57B4 el primer byte es la fila
+C 0x57B7 una ficha suelta: la que se hace, se carga o se guarda
+C 0x57BB BC, sin ceros delante
+C 0x57BE cuantos son en el grupo
+C 0x57C1 es el unico
+L 0x57CA reparte_el_oro_p3
+L 0x57CD reparte_el_oro_p4
+C 0x57CD lo escribe
+C 0x57D0 pone [ANY KEY] y espera una tecla
+C 0x57D3 cuantos son en el grupo
+L 0x57D7 oro_de_uno
+C 0x57D8 cuantos son en el grupo
+C 0x57DC del primero al ultimo
+C 0x57DD IX, los datos del numero A
+C 0x57E0 su dinero, byte bajo
+C 0x57E3 su dinero, byte alto
+C 0x57E6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x57EC quince mil es lo mas
+C 0x57EF sin acarreo, para restar
+C 0x57F5 cinco filas
+C 0x57FB el primer byte es la fila
+C 0x5801 lo escribe
+C 0x5807 lo escribe
+C 0x580A mas larga cuanto mas alto el numero
+C 0x580D mas larga cuanto mas alto el numero
+L 0x5815 le_cabe
+L 0x5816 le_cabe_p1
+C 0x5816 su dinero, byte bajo
+C 0x5819 su dinero, byte alto
+C 0x581F lo que llevan: 0 nada, 1 oro, 2 y armas, 3 todo, 4 el manto
+C 0x5822 solo oro
+C 0x5824 se acabo
+L 0x5874 lleva_un_arma
+C 0x5874 del 0 al 99
+C 0x5876 A, un azar menor que C
+C 0x587A el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x587D por 2
+C 0x587F el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x5884 solo del cuarto piso para abajo
+C 0x5887 el ruido
+C 0x588A cinco filas
+C 0x588D el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x5892 que articulo
+C 0x5895 fila 7, columna 13
+C 0x5898 DE, el numero A de la lista
+C 0x589F el primer byte es la fila
+C 0x58A3 lo escribe
+C 0x58A9 lo escribe
+C 0x58AC pone [ANY KEY] y espera una tecla
+L 0x58AF quien_la_quiere
+C 0x58AF cinco filas
+C 0x58B2 A, quien
+C 0x58B5 quien se lo queda
+C 0x58B9 se acabo
+C 0x58BC Z, si el arma es de dos manos y lo lleva
+C 0x58C1 pregunta si lo deja; Z, si
+L 0x58C6 se_la_queda
+C 0x58C6 quien se lo queda
+C 0x58C9 IX, los datos del numero A
+C 0x58CC que articulo
+C 0x58CF su arma
+C 0x58D2 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x58D5 por 2
+C 0x58D7 A, un azar menor que C
+C 0x58DB lo buena que es su arma
+C 0x58DE solo del cuarto piso para abajo
+L 0x58E1 busca_el_nombre DE, el numero A de la lista
+L 0x58E5 busca_el_nombre_p1
+C 0x58EB DE, el numero A de la lista
+L 0x5946 lleva_una_armadura solo del cuarto piso para abajo
+C 0x5946 del 0 al 99
+C 0x5948 A, un azar menor que C
+C 0x594C el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x594F por 2
+C 0x5951 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x5956 se acabo
+C 0x5959 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x595C del cuarto para abajo
+C 0x595E se acabo
+C 0x5961 el ruido
+C 0x5964 cinco filas
+C 0x5967 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x596C que articulo
+C 0x596F fila 13, columna 17
+C 0x5972 DE, el numero A de la lista
+C 0x5979 el primer byte es la fila
+C 0x597D lo escribe
+C 0x5983 lo escribe
+C 0x5986 pone [ANY KEY] y espera una tecla
+C 0x5989 cinco filas
+C 0x598C A, quien
+C 0x598F quien se lo queda
+C 0x5993 se acabo
+C 0x5996 IX, los datos del numero A
+C 0x5999 que articulo
+C 0x599C su armadura
+C 0x599F casco, escudo y dos veces la armadura
+C 0x59A2 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x59A5 por 2
+C 0x59A7 A, un azar menor que C
+C 0x59AB lo buena que es su armadura
+C 0x59AE se acabo
+L 0x59DE vuelve_de_la_pelea se acabo
+C 0x59DE casco, escudo y dos veces la armadura
+C 0x59E1 nombres, vidas y figuras
+L 0x59E5 un_golpe_de_espada uno pega a otro
+C 0x59E5 cinco filas
+C 0x59E8 NZ, si pega uno de los tuyos
+C 0x59ED blanco
+L 0x59F1 un_golpe_de_espada_p1
+C 0x59F1 rojo
+L 0x59F3 un_golpe_de_espada_p2
+C 0x59F3 el color de las letras
+C 0x59F6 a quien le pegan
+C 0x59FA IX, los datos del numero A
+C 0x5A01 quien pega
+C 0x5A05 IX, los datos del numero A
+C 0x5A08 del 0 al 99
+C 0x5A0A A, un azar menor que C
+C 0x5A0E un azar del 1 al 100
+C 0x5A11 quien pega
+C 0x5A14 es uno de ellos
+C 0x5A16 su destreza por setenta, contra la del otro por un azar
+C 0x5A18 lo buena que es su armadura
+L 0x5A1B acierta_o_no su destreza por setenta, contra la del otro por un azar
+C 0x5A1B su destreza
+C 0x5A1E setenta
+C 0x5A20 HL, A por E
+C 0x5A24 su destreza
+C 0x5A27 un azar del 1 al 100
+C 0x5A2A HL, A por E
+C 0x5A2E sin acarreo, para restar
+C 0x5A31 arma por azar, por fuerza, entre setenta
+C 0x5A36 el primer byte es la fila
+C 0x5A3F lo escribe
+C 0x5A48 lo escribe
+L 0x5A4E cuanto_le_quita arma por azar, por fuerza, entre setenta
+C 0x5A4E del 0 al 4
+C 0x5A50 A, un azar menor que C
+C 0x5A55 su arma
+C 0x5A58 HL, A por E
+C 0x5A5C su fuerza
+C 0x5A5F HL, A por E
+C 0x5A64 C, HL entre A
+C 0x5A69 lo que le quitaria sin defensa
+C 0x5A6C un azar del 1 al 100
+C 0x5A6F uno de cada cien: golpe bueno
+C 0x5A76 el primer byte es la fila
+C 0x5A79 lo que le quitaria sin defensa
+C 0x5A7C vez y media
+C 0x5A7E HL, A por E
+C 0x5A83 C, HL entre A
+C 0x5A87 lo que le quitaria sin defensa
+L 0x5A8A menos_la_defensa
+C 0x5A8A lo que le quitaria sin defensa
+C 0x5A8D su defensa
+C 0x5A92 a cero
+L 0x5A93 menos_la_defensa_p1
+C 0x5A93 lo que le quita
+C 0x5A96 NZ, si pega uno de los tuyos
+C 0x5A9B lo que le quita
+C 0x5A9E lo buena que es su arma
+C 0x5AA1 lo que le quita
+L 0x5AA6 menos_la_defensa_p2
+C 0x5AA6 lo que le quita
+C 0x5AA9 lo buena que es su armadura
+C 0x5AAC lo que le quita
+C 0x5AB1 a cero
+C 0x5AB2 lo que le quita
+L 0x5AB5 menos_la_defensa_p3
+C 0x5AB5 lo que le quita
+C 0x5AB8 no le ha hecho nada
+C 0x5ABE el primer byte es la fila
+C 0x5AC7 lo escribe
+C 0x5AD0 lo escribe
+L 0x5AD6 le_da
+C 0x5AD6 el ruido
+C 0x5AD9 lo que le quita
+C 0x5ADD su vida
+L 0x5AE4 le_da_p1
+C 0x5AE4 su vida
+C 0x5AE7 NZ, si pega uno de los tuyos
+C 0x5AEC la vida que les queda
+C 0x5AEF lo que le quita
+C 0x5AF5 no le ha hecho nada
+L 0x5AFD le_da_p2
+C 0x5AFD la vida que les queda
+C 0x5B00 baja tambien la vida maxima
+L 0x5B02 le_da_p3
+C 0x5B02 la vida de los tuyos
+C 0x5B05 lo que le quita
+C 0x5B0B no le ha hecho nada
+L 0x5B13 le_da_p4
+C 0x5B13 la vida de los tuyos
+L 0x5B16 el_Wraith baja tambien la vida maxima
+C 0x5B16 que bicho es; 0, gente
+C 0x5B19 solo el bicho 24
+C 0x5B1D lo que le quita
+C 0x5B21 su vida, entera
+L 0x5B29 el_Wraith_p1
+C 0x5B29 su vida, entera
+C 0x5B2C el color de las letras
+C 0x5B30 blanco
+C 0x5B32 el color de las letras
+C 0x5B35 NZ, si pega uno de los tuyos
+C 0x5B38 las diez filas de los nombres
+C 0x5B3B nombres, vidas y figuras
+C 0x5B42 el color de las letras
+L 0x5B45 sigue_en_pie
+C 0x5B45 su vida
+C 0x5B4E el primer byte es la fila
+C 0x5B57 lo escribe
+C 0x5B60 lo escribe
+C 0x5B63 lo que le quita
+C 0x5B66 BC, sin ceros delante
+C 0x5B6C lo escribe
+C 0x5B6F blanco
+C 0x5B71 el color de las letras
+C 0x5B74 nombres, vidas y figuras
+C 0x5B77 NZ, si pega uno de los tuyos
+L 0x5B83 cae
+C 0x5B86 el primer byte es la fila
+C 0x5B8F lo escribe
+C 0x5B98 lo escribe
+L 0x5B9E cae_p1
+C 0x5BA3 el ruido
+C 0x5BA6 NZ, si pega uno de los tuyos
+C 0x5BAB cuantos son en el grupo
+C 0x5BB3 desde cual se corrige
+C 0x5BB6 cuantos son ellos
+C 0x5BBB hasta cual
+C 0x5BBE cuantos son en el grupo
+C 0x5BC3 hasta cual se corre
+C 0x5BC6 y corre los numeros
+L 0x5BCC cae_uno_de_los_tuyos
+C 0x5BCC a quien le pegan
+C 0x5BD0 los de detras, un sitio adelante
+L 0x5BD5 cae_uno_de_ellos
+C 0x5BD5 cuantos son ellos
+C 0x5BD9 cuantos son ellos
+L 0x5BE2 cae_uno_de_ellos_p1
+C 0x5BE2 cuantos de ellos se ven
+C 0x5BE8 a cero
+C 0x5BE9 desde cual se corrige
+C 0x5BEC cuantos son en el grupo
+C 0x5BF0 hasta cual
+C 0x5BF3 cuantos son ellos
+C 0x5BF8 hasta cual se corre
+C 0x5BFB y corre los numeros
+C 0x5C01 los de detras, un sitio adelante
+L 0x5C04 cae_uno_de_ellos_p2
+C 0x5C04 blanco
+C 0x5C06 el color de las letras
+C 0x5C09 nombres, vidas y figuras
+L 0x5C0F tiempo_para_leer
+C 0x5C0F 2 veces
+L 0x5C11 tiempo_para_leer_p1
+C 0x5C12 mas larga cuanto mas alto el numero
+L 0x5C19 borra_de_los_blancos y corre los numeros
+C 0x5C19 desde cual se corrige
+L 0x5C1D borra_de_los_blancos_p1
+C 0x5C1F A, a quien pega el numero A
+C 0x5C23 a quien le pegan
+C 0x5C30 hasta cual
+C 0x5C36 a quien le pegan
+L 0x5C3A borra_de_los_blancos_p2
+C 0x5C3D A, a quien pega el numero A
+C 0x5C41 A, a quien pega el numero C
+C 0x5C46 hasta cual se corre
+L 0x5C4D apunta_que_no_hay
+C 0x5C52 A, a quien pega el numero C
+L 0x5C58 uno_menos
+C 0x5C5D A, a quien pega el numero C
+L 0x5C63 borra_del_orden
+L 0x5C65 borra_del_orden_p1
+C 0x5C67 A, quien pega en ese turno
+C 0x5C6B a quien le pegan
+L 0x5C7A borra_del_orden_p2
+C 0x5C7A es uno de ellos
+L 0x5C89 borra_del_orden_p3
+C 0x5C8B cuantos son ellos, mas cinco
+L 0x5C93 apunta_que_no_pega
+C 0x5C98 A, quien pega en el turno C
+L 0x5C9E uno_menos_en_el_orden
+C 0x5CA3 A, quien pega en el turno C
+L 0x5CA9 corre_los_datos los de detras, un sitio adelante
+C 0x5CA9 a quien le pegan
+C 0x5CAD cuantos son ellos, mas cinco
+C 0x5CB3 a quien le pegan
+C 0x5CB7 cuantos son ellos, mas cinco
+C 0x5CBD a quien le pegan
+L 0x5CC1 corre_los_datos_p1
+C 0x5CC3 IX, los datos del numero A
+C 0x5CCE IX, los datos del numero A
+C 0x5CD1 su vida
+C 0x5CD4 su vida
+C 0x5CD7 su vida, entera
+C 0x5CDA su vida, entera
+C 0x5CDD su destreza
+C 0x5CE0 su destreza
+C 0x5CE3 su fuerza
+C 0x5CE6 su fuerza
+C 0x5CE9 su arma
+C 0x5CEC su arma
+C 0x5CEF su defensa
+C 0x5CF2 su defensa
+C 0x5CFA su cabeza
+C 0x5CFD su cabeza
+C 0x5D00 su casco
+C 0x5D03 su casco
+C 0x5D06 su ropa
+C 0x5D09 su ropa
+C 0x5D0C su armadura
+C 0x5D0F su armadura
+L 0x5D12 corre_los_datos_p2
+C 0x5D18 y el nombre
+C 0x5D1B 12 bytes
+L 0x5D23 lee_a_quien_pega A, a quien pega el numero A
+C 0x5D25 a quien pega cada uno, o su destreza
+L 0x5D28 lee_a_quien_pega_p1
+C 0x5D2C a quien pega cada uno, o su destreza
+L 0x5D30 lee_el_orden A, quien pega en ese turno
+C 0x5D32 en que orden pegan
+L 0x5D37 apunta_a_quien_pega A, a quien pega el numero C
+C 0x5D39 a quien pega cada uno, o su destreza
+L 0x5D3C apunta_a_quien_pega_p1
+C 0x5D40 a quien pega cada uno, o su destreza
+L 0x5D44 apunta_el_orden A, quien pega en el turno C
+C 0x5D46 en que orden pegan
+L 0x5DB2 pinta_a_los_enemigos
+C 0x5DB2 cuantos de ellos se ven
+C 0x5DB5 no se ve a ninguno
+C 0x5DB8 diez filas de doce caracteres
+L 0x5DBF pinta_a_los_enemigos_p1
+C 0x5DC5 el primer byte es la fila
+C 0x5DC8 cuantos de ellos se ven
+L 0x5DCC nombre_y_vida_de_uno
+C 0x5DCD cuantos de ellos se ven
+C 0x5DD2 las fichas de ellos empiezan en la seis
+C 0x5DD3 IX, los datos del numero A
+C 0x5DD6 columna 144
+C 0x5DDE lo escribe
+C 0x5DE4 lo escribe
+L 0x5DF0 pinta_sus_vidas
+C 0x5DF0 cuantos de ellos se ven
+L 0x5DF4 pinta_sus_vidas_p1
+L 0x5DFC es_de_los_tuyos NZ, si pega uno de los tuyos
+C 0x5DFC quien pega
+C 0x5DFF es uno de ellos
+L 0x5E07 es_de_los_tuyos_p1
+L 0x5E08 es_de_los_tuyos_p2
+L 0x5E0A nombre_del_que_pega
+C 0x5E0D lo escribe
+L 0x5E11 nombre_del_otro
+C 0x5E14 lo escribe
+L 0x5E39 lista_de_enemigos
+C 0x5E3C el primer byte es la fila
+C 0x5E3F cuantos de ellos se ven
+L 0x5E43 lista_de_enemigos_p1
+C 0x5E44 cuantos de ellos se ven
+C 0x5E49 las fichas de ellos empiezan en la seis
+C 0x5E4B IX, los datos del numero A
+C 0x5E4E columna 128
+C 0x5E56 lo escribe
+C 0x5E5A 5 veces
+C 0x5E5D del numero a la tecla
+C 0x5E5F una letra, donde toque
+C 0x5E65 lo escribe
+C 0x5E6B lo escribe
+C 0x5E71 lo escribe
+L 0x5E81 elige_enemigo
+C 0x5E87 ¿"1"?
+C 0x5E8B ¿"6"?
+C 0x5E8F de la tecla al numero
+C 0x5E92 cuantos son ellos
+L 0x5F5B que_bicho_es el que toque, segun el piso
+L 0x5F5F lee_la_tabla_del_piso
+C 0x5F61 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+L 0x5F67 lee_la_tabla_del_piso_p1
+C 0x5F67 en la ciudad
+L 0x5F6E lee_la_tabla_del_piso_p2
+C 0x5F70 y el que ha tocado
+L 0x5F76 cuanto_sale
+L 0x5F7C cuantos_mas
+L 0x6072 dato_del_bicho el numero A de los siete
+C 0x6073 que bicho es; 0, gente
+L 0x607D dato_del_bicho_p1
+L 0x6084 dato_del_bicho_p2
+C 0x6089 el que se pide
+L 0x6156 nombre_del_bicho
+C 0x6157 que bicho es; 0, gente
+L 0x615E nombre_del_bicho_p1
+L 0x6161 nombre_del_bicho_p2
+L 0x6168 nombre_del_bicho_p3
+C 0x6168 el nombre del bicho
+L 0x621E barra_de_vida_del_enemigo
+C 0x6220 que mitad de la barra
+C 0x6224 la tabla de los dibujos de los caracteres
+C 0x6227 cuantos de ellos se ven
+C 0x622B del primero al ultimo
+L 0x6230 barra_de_vida_del_enemigo_p1
+C 0x6236 la que tiene, sobre la que puede tener
+L 0x623F sprite_de_la_barra
+C 0x6243 la tabla de los sprites
+C 0x6246 los sprites de ellos, del cinco en adelante
+C 0x624C cada uno, dieciseis lineas mas abajo
+L 0x6251 sprite_de_la_barra_p1
+C 0x6258 otros cuatro bytes, y otra linea
+L 0x625B sprite_de_la_barra_p2
+C 0x625F su vida, entera
+L 0x6268 sprite_de_la_barra_p3
+C 0x6268 a la derecha
+C 0x6275 negro
+C 0x627B los dibujos de los sprites
+L 0x6285 sprite_de_la_barra_p4
+L 0x628C sprite_de_la_barra_p5
+C 0x6296 la tabla de los sprites
+C 0x6299 cuarenta bytes: la ficha siguiente
+B 0x62AD ===== LOS DIBUJOS DE LA PELEA =====
+L 0x62AD dibuja_a_los_enemigos
+C 0x62AD diez filas de doce caracteres
+C 0x62B3 que bicho es; 0, gente
+C 0x62B6 el 29 no se ve
+C 0x62B9 en grande
+C 0x62BC en pequeno
+L 0x62C0 dibuja_al_primero en grande
+C 0x62C0 que bicho es; 0, gente
+C 0x62C3 es gente
+C 0x62C4 con su cabeza y su ropa
+C 0x62CC por 2
+C 0x62E4 para centrarlo
+L 0x62E8 dibuja_a_una_persona con su cabeza y su ropa
+C 0x62EA cual se dibuja, o en que fila esta la flecha
+C 0x62ED la tabla de los dibujos de los caracteres
+C 0x62F0 fila 13, punto 160
+C 0x62F4 o el casco
+C 0x62F7 ropa o armadura
+C 0x62FA arma y escudo
+L 0x62FE segun_lo_que_mide para centrarlo
+C 0x62FF dos de ancho
+C 0x6307 tres
+C 0x631B los grandes
+L 0x6324 segun_lo_que_mide_p1
+L 0x6329 segun_lo_que_mide_p2
+L 0x632E segun_lo_que_mide_p3
+L 0x6331 segun_lo_que_mide_p4
+C 0x6332 fila 12, punto 144
+C 0x6335 la tabla de los dibujos de los caracteres
+C 0x6340 B columnas de C caracteres
+L 0x6344 pinta_un_dibujo B columnas de C caracteres
+L 0x6346 pinta_un_dibujo_p1
+C 0x6347 forma y color
+C 0x634A una fila mas abajo
+C 0x6350 dieciseis bytes por caracter
+L 0x6364 dibuja_a_los_de_detras en pequeno
+C 0x6364 cuantos son ellos
+C 0x636E C, HL entre A
+C 0x6372 que bicho es; 0, gente
+C 0x6378 por 16
+C 0x6382 la tabla de los dibujos de los caracteres
+C 0x6394 de un caracter de ancho
+L 0x6397 dibuja_a_los_de_detras_p1
+L 0x639E dibuja_a_los_de_detras_p2
+C 0x63A2 por cada fila
+L 0x63A6 dibuja_a_los_de_detras_p3
+C 0x63AE de un caracter de ancho
+L 0x63B2 pinta_en_pequeno de un caracter de ancho
+L 0x63B4 pinta_en_pequeno_p1
+C 0x63B5 forma y color
+C 0x63B8 una fila mas abajo
+L 0x63CE multiplica HL, A por E
+C 0x63CF ocho bits
+L 0x63D6 multiplica_p1
+C 0x63D6 con ese bit, suma
+L 0x63DB multiplica_p2
+C 0x63DE HL por 2
+L 0x63E4 multiplica_p3
+L 0x63E6 divide C, HL entre A
+C 0x63EA nueve vueltas
+L 0x63ED divide_p1
+L 0x63F2 divide_p2
+C 0x63FC HL por 2
+L 0x6402 divide_p3
+L 0x6405 divide_p4
+L 0x640A divide_p5
+B 0x7746 ===== LO QUE PASA EN UNA CASILLA =====
+L 0x7746 que_pasa_aqui
+C 0x774B dos bytes cada una
+C 0x7753 y a ella
+L 0x7774 escalera_arriba
+C 0x7774 "うえに あがる"
+C 0x7777 centrado, dentro de la vista
+C 0x777A "かいだんが ある!"
+C 0x777D centrado, dentro de la vista
+C 0x7782 1, aqui se puede subir
+L 0x7786 escalera_abajo
+C 0x7786 "したに おりる"
+C 0x7789 centrado, dentro de la vista
+C 0x778C "かいだんが ある!"
+C 0x778F centrado, dentro de la vista
+C 0x7794 1, aqui se puede bajar
+L 0x7798 muro_falso se pasa como si nada
+C 0x7798 a cero
+C 0x7799 lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+L 0x779D agujero_en_el_techo
+C 0x779D "てんじょうに"
+C 0x77A0 centrado, dentro de la vista
+C 0x77A3 "ぬけあなが ある!"
+C 0x77A6 centrado, dentro de la vista
+C 0x77AB 1, aqui se puede subir
+L 0x77AF agujero_en_el_suelo
+C 0x77AF "じめんに"
+C 0x77B2 centrado, dentro de la vista
+C 0x77B5 "ぬけあなが ある!"
+C 0x77B8 centrado, dentro de la vista
+C 0x77BD 1, aqui se puede bajar
+L 0x77C1 agujeros_en_los_dos
+C 0x77C1 "てんじょうと"
+C 0x77C4 centrado, dentro de la vista
+C 0x77C7 "じめんに"
+C 0x77CA centrado, dentro de la vista
+C 0x77CD "ぬけあなが ある!"
+C 0x77D0 centrado, dentro de la vista
+C 0x77D5 1, aqui se puede subir
+C 0x77D8 1, aqui se puede bajar
+L 0x77DC nada
+L 0x77DD color_negro
+L 0x77E7 color_rojo
+L 0x77F1 color_morado
+L 0x77FD color_verde
+L 0x7809 color_azul
+L 0x7813 color_amarillo
+L 0x781E color_blanco
+L 0x7823 pone_el_color el color que llevan
+C 0x7823 el nombre del color
+C 0x7826 el color que llevan encima
+C 0x7829 el color de los muros de lado, en el laberinto
+L 0x7830 mira_los_letreros
+L 0x7833 compara_el_sitio X, Y y hacia donde mira
+C 0x7833 la X
+C 0x7839 la Y
+C 0x7840 y hacia donde mira
+L 0x784B compara_el_sitio_p1
+C 0x784E la rutina de ese sitio
+L 0x7851 compara_el_sitio_p2
+L 0x7852 compara_el_sitio_p3
+L 0x7853 compara_el_sitio_p4
+C 0x785A X, Y y hacia donde mira
+B 0x7A57 ===== EL BANCO =====
+L 0x7A57 sale_del_medico_a_la_calle
+C 0x7A59 1, puede venir alguien; 0, en casa del medico
+L 0x7A5D entra_en_casa_del_medico ahi no puede venir nadie
+C 0x7A5D a cero
+C 0x7A5E 1, puede venir alguien; 0, en casa del medico
+L 0x7A62 banco el banco
+C 0x7A62 limpia el texto y los mensajes
+C 0x7A66 IX, los datos del numero A
+C 0x7A69 su cabeza
+C 0x7A6D su ropa
+C 0x7A71 el tendero, sin nada en las manos
+C 0x7A74 el tendero, con lo que tenga puesto
+C 0x7A7A el primer byte es la fila
+C 0x7A7D pone [ANY KEY] y espera una tecla
+L 0x7A80 a_quien_atiende
+C 0x7A80 cinco filas
+C 0x7A86 el primer byte es la fila
+L 0x7A89 a_quien_atiende_p1
+C 0x7A89 los nombres del grupo, y escoger uno
+C 0x7A8D a la calle
+C 0x7A94 cual del grupo
+L 0x7A97 ingresar_o_sacar
+C 0x7A97 cinco filas
+C 0x7A9D el primer byte es la fila
+L 0x7AA0 ingresar_o_sacar_p1
+C 0x7AA6 L: otro
+C 0x7AAA ¿"L"?
+C 0x7AAE D: ingresar
+C 0x7AB2 ¿"D"?
+C 0x7AB6 W: sacar
+C 0x7ABB ¿"W"?
+L 0x7AC2 ingresar
+C 0x7AC2 cinco filas
+C 0x7AC8 el primer byte es la fila
+C 0x7ACB cual del grupo
+C 0x7ACE IX, los datos del numero A
+C 0x7AD4 lo escribe
+C 0x7ADA lo escribe
+C 0x7ADD en cinco cifras
+C 0x7AE3 lo escribe
+C 0x7AE6 hasta cinco cifras; Z, si ninguna
+C 0x7AEC HL, lo que le quedaria
+C 0x7AF1 acarreo, si pasa
+C 0x7AF6 su dinero, byte bajo
+C 0x7AF9 su dinero, byte alto
+C 0x7AFC el precio, o el numero tecleado
+C 0x7B00 sin acarreo, para restar
+C 0x7B03 su dinero, byte bajo
+C 0x7B06 su dinero, byte alto
+C 0x7B0E lo del banco, de diez mil en diez mil
+L 0x7B14 suma_al_banco
+C 0x7B14 el precio, o el numero tecleado
+C 0x7B17 lo del banco, byte alto
+C 0x7B1A lo del banco, byte bajo
+C 0x7B1E el precio, o el numero tecleado
+L 0x7B21 suma_al_banco_p1
+C 0x7B26 lo del banco, de diez mil en diez mil
+L 0x7B2E suma_al_banco_p2
+C 0x7B2E el precio, o el numero tecleado
+C 0x7B31 lo del banco, byte bajo
+C 0x7B34 lo del banco, byte alto
+L 0x7B3A sacar
+C 0x7B3A cinco filas
+C 0x7B40 el primer byte es la fila
+C 0x7B43 cual del grupo
+C 0x7B46 IX, los datos del numero A
+C 0x7B4C lo escribe
+C 0x7B52 lo escribe
+C 0x7B55 lo del banco, byte bajo
+C 0x7B58 lo del banco, byte alto
+C 0x7B5B lo del banco, de diez mil en diez mil
+L 0x7B66 sacar_p1
+C 0x7B6A BC, sin ceros delante
+L 0x7B71 cuanto_saca
+C 0x7B74 lo escribe
+C 0x7B77 hasta cinco cifras; Z, si ninguna
+C 0x7B7D el precio, o el numero tecleado
+C 0x7B80 una ficha suelta: la que se hace, se carga o se guarda
+C 0x7B83 su dinero, byte bajo
+C 0x7B86 su dinero, byte alto
+C 0x7B89 el precio, o el numero tecleado
+C 0x7B91 sin acarreo, para restar
+C 0x7B96 acarreo, si pasa
+C 0x7B9B el precio, o el numero tecleado
+C 0x7BA1 sin acarreo, para restar
+C 0x7BA6 lo del banco, de diez mil en diez mil
+C 0x7BAC lo del banco, de diez mil en diez mil
+C 0x7BAF el precio, o el numero tecleado
+L 0x7BB2 cuanto_saca_p1
+C 0x7BB2 lo del banco, byte bajo
+C 0x7BB5 lo del banco, byte alto
+C 0x7BB8 el precio, o el numero tecleado
+C 0x7BBC sin acarreo, para restar
+C 0x7BC1 lo del banco, de diez mil en diez mil
+C 0x7BC8 lo del banco, de diez mil en diez mil
+C 0x7BCB lo del banco, byte bajo
+C 0x7BCE lo del banco, byte alto
+C 0x7BD5 el precio, o el numero tecleado
+C 0x7BD9 sin acarreo, para restar
+L 0x7BDC resta_del_banco
+C 0x7BDC lo del banco, byte bajo
+C 0x7BDF lo del banco, byte alto
+C 0x7BE2 una ficha suelta: la que se hace, se carga o se guarda
+C 0x7BE5 su dinero, byte bajo
+C 0x7BE8 su dinero, byte alto
+C 0x7BEC su dinero, byte bajo
+C 0x7BEF su dinero, byte alto
+L 0x7BF5 diez_miles
+C 0x7BFA una letra, donde toque
+C 0x7C00 lo escribe
+L 0x7C04 escribe_un_numero BC, sin ceros delante
+C 0x7C08 una cifra; los ceros de delante, no
+L 0x7C0C cifras_de_BC
+C 0x7C0C BC, a cuatro cifras; con acarreo, si pasa de diez mil
+C 0x7C11 una cifra; los ceros de delante, no
+C 0x7C15 una cifra; los ceros de delante, no
+C 0x7C19 una cifra; los ceros de delante, no
+L 0x7C1E una_cifra una cifra; los ceros de delante, no
+C 0x7C1F "0"
+C 0x7C27 en blanco
+L 0x7C2B una_cifra_p1
+L 0x7C2D una_cifra_p2
+C 0x7C31 una letra, donde toque
+L 0x7C35 sale_de_la_tienda a la calle
+C 0x7C35 un paso atras, sin girarse
+L 0x7D27 pasa_de_quince_mil acarreo, si pasa
+C 0x7D2A el precio, o el numero tecleado
+C 0x7D2E sin acarreo, para restar
+L 0x7D32 pasa_de_diez_mil
+C 0x7D35 el precio, o el numero tecleado
+C 0x7D39 sin acarreo, para restar
+L 0x7D3D menos_diez_mil
+C 0x7D3D el precio, o el numero tecleado
+C 0x7D43 sin acarreo, para restar
+C 0x7D46 el precio, o el numero tecleado
+L 0x7D4A escribe_en_hexadecimal solo para el que ensena el sitio, que no lo llama nadie
+C 0x7D4C la cifra alta
+C 0x7D50 y la baja
+L 0x7D59 un_digito_hexadecimal
+C 0x7D5D en decimal
+C 0x7D60 en decimal
+C 0x7D61 una letra, donde toque
+L 0x7D65 teclea_un_numero hasta cinco cifras; Z, si ninguna
+C 0x7D65 una ficha suelta: la que se hace, se carga o se guarda
+C 0x7D68 a cero
+C 0x7D69 cuantas letras o cifras lleva
+L 0x7D6C teclea_un_numero_p1
+C 0x7D74 RETURN
+C 0x7D78 borrar
+C 0x7D84 ¿"0"?
+C 0x7D88 ¿":"?
+C 0x7D8C una letra, donde toque
+C 0x7D8F de la tecla al numero
+C 0x7D93 cuantas letras o cifras lleva
+C 0x7D97 cuantas letras o cifras lleva
+L 0x7D9E teclea_un_numero_p2
+L 0x7DB1 borra_una_cifra
+C 0x7DB1 cuantas letras o cifras lleva
+C 0x7DB4 no ha escrito nada
+C 0x7DB8 cuantas letras o cifras lleva
+L 0x7DC3 cifras_a_numero
+C 0x7DC3 cuantas letras o cifras lleva
+C 0x7DC6 no ha escrito nada
+C 0x7DCE cuantas letras o cifras lleva
+C 0x7DDB cuantas letras o cifras lleva
+C 0x7DE4 cuantas letras o cifras lleva
+C 0x7DF1 cuantas letras o cifras lleva
+C 0x7E00 el precio, o el numero tecleado
+L 0x7E07 cifras_a_numero_p1
+C 0x7E0A el precio, o el numero tecleado
+L 0x7E11 cifras_a_numero_p2
+C 0x7E18 el precio, o el numero tecleado
+L 0x7E1F decimal_a_binario
+C 0x7E25 dos bytes
+L 0x7E28 decimal_a_binario_p1
+C 0x7E2C la cifra alta, abajo
+L 0x7E30 decimal_a_binario_p2
+C 0x7E30 una cifra
+L 0x7E3B decimal_a_binario_p3
+L 0x7E3F decimal_a_binario_p4
+C 0x7E41 HL por diez, mas la cifra
+C 0x7E44 por 2
+L 0x7E4B decimal_a_binario_p5
+C 0x7E4C una cifra y la otra
+C 0x7E4F el otro byte
+L 0x7E59 decimal_a_binario_p6
+C 0x7E5B no era una cifra
+B 0x7E5F ===== LOS MEDICOS =====
+L 0x7E5F cirujano cura, a tanto el punto
+C 0x7E5F limpia el texto y los mensajes
+C 0x7E63 IX, los datos del numero A
+C 0x7E66 su cabeza
+C 0x7E6A el tendero, sin nada en las manos
+C 0x7E6D su armadura
+C 0x7E71 el tendero, con lo que tenga puesto
+C 0x7E77 el primer byte es la fila
+C 0x7E7A pone [ANY KEY] y espera una tecla
+C 0x7E7D el dinero de cada uno, en la vista
+C 0x7E80 cuantos son en el grupo
+L 0x7E84 cura_a_uno
+C 0x7E85 cuantos son en el grupo
+C 0x7E89 del primero al ultimo
+C 0x7E8A cual del grupo
+C 0x7E8D IX, los datos del numero A
+C 0x7E90 su dinero, byte bajo
+C 0x7E93 su dinero, byte alto
+C 0x7E98 su vida, entera
+C 0x7E9B su vida
+C 0x7EA0 cual se dibuja, o en que fila esta la flecha
+C 0x7EA6 cada punto cuesta su nivel, mas uno
+L 0x7EAE cura_a_uno_p1
+C 0x7EB1 el precio, o el numero tecleado
+C 0x7EB7 cinco filas
+C 0x7EBD el primer byte es la fila
+C 0x7EC3 lo escribe
+C 0x7EC9 lo escribe
+C 0x7ECC el precio, o el numero tecleado
+C 0x7ED6 lo escribe
+C 0x7ED9 Z, si
+C 0x7EDE cual se dibuja, o en que fila esta la flecha
+C 0x7EE1 su vida
+C 0x7EE4 su vida
+C 0x7EE7 le quita el precio y ensena lo que queda
+C 0x7EEA nombres, vidas y figuras
+C 0x7EED el dinero de cada uno, en la vista
+L 0x7EF0 cura_a_uno_p2
+C 0x7EF3 un paso atras, sin girarse
+L 0x7EF6 lo_que_pueda_pagar
+C 0x7EF6 su dinero, byte bajo
+C 0x7EF9 su dinero, byte alto
+C 0x7EFC el precio, o el numero tecleado
+C 0x7F00 sin acarreo, para restar
+C 0x7F04 su dinero, byte bajo
+C 0x7F07 su dinero, byte alto
+C 0x7F0A el precio, o el numero tecleado
+C 0x7F0D su nivel
+L 0x7F14 lo_que_pueda_pagar_p1
+C 0x7F15 sin acarreo, para restar
+C 0x7F1A cual se dibuja, o en que fila esta la flecha
+L 0x7F76 examen Slea dice los numeros, que no se ven en otro sitio
+C 0x7F76 limpia el texto y los mensajes
+C 0x7F7A IX, los datos del numero A
+C 0x7F7D su cabeza
+C 0x7F81 el tendero, sin nada en las manos
+C 0x7F84 su armadura
+C 0x7F88 el tendero, con lo que tenga puesto
+C 0x7F8B "わたしは Slea という いしゃです。"
+C 0x7F8E el primer byte es la fila
+C 0x7F91 pone [ANY KEY] y espera una tecla
+C 0x7F94 cinco filas
+C 0x7F97 el dinero de cada uno, en la vista
+C 0x7F9A cuantos son en el grupo
+L 0x7F9E examen_p1
+C 0x7F9E "だれを みて あげましょうか? [L] Leave"
+C 0x7FA1 el primer byte es la fila
+L 0x7FA4 examen_p2
+C 0x7FA4 A, del 1 al 5; 6 se va; FFh, otra cosa
+C 0x7FAF cual del grupo
+C 0x7FB2 cinco filas
+C 0x7FB5 cual del grupo
+C 0x7FB8 IX, los datos del numero A
+C 0x7FBB su nivel
+C 0x7FC1 dieciseis monedas por nivel
+C 0x7FC5 el precio, o el numero tecleado
+C 0x7FC8 un texto vacio
+C 0x7FCB el primer byte es la fila
+C 0x7FD1 lo escribe
+C 0x7FD4 "けんさには"
+C 0x7FD7 lo escribe
+C 0x7FDA el precio, o el numero tecleado
+C 0x7FE1 "ひつようですが よろしいですか ? [Y/N]"
+C 0x7FE4 lo escribe
+C 0x7FE7 Z, si
+C 0x7FEC cinco filas
+C 0x7FEF HL, lo que le quedaria
+C 0x7FF2 no le llega
+C 0x7FF4 "LVL ="
+C 0x7FF7 su nivel
+C 0x7FFD "LIFE="
+C 0x8000 su vida, entera
+C 0x8006 "STR ="
+C 0x8009 su fuerza
+C 0x800F "DEX ="
+C 0x8012 su destreza
+C 0x8018 le quita el precio y ensena lo que queda
+C 0x801B pone [ANY KEY] y espera una tecla
+L 0x801E otro_examen
+C 0x801E cinco filas
+L 0x8024 sale_del_examen
+C 0x8024 un paso atras, sin girarse
+L 0x8027 sin_dinero no le llega
+C 0x8027 cinco filas
+C 0x802A un texto vacio
+C 0x802D el primer byte es la fila
+C 0x8033 lo escribe
+C 0x8036 "さん おかねが たりません。"
+C 0x8039 lo escribe
+C 0x803C pone [ANY KEY] y espera una tecla
+L 0x80D0 letrero_y_numero
+C 0x80D1 el primer byte es la fila
+L 0x80D5 numero_de_un_byte
+C 0x80D9 BC, sin ceros delante
+L 0x80DE botica Pandora: frascos y pocimas
+C 0x80DE limpia el texto y los mensajes
+C 0x80E2 IX, los datos del numero A
+C 0x80E5 su cabeza
+C 0x80E9 el tendero, sin nada en las manos
+C 0x80EC su armadura
+C 0x80F0 el tendero, con lo que tenga puesto
+C 0x80F3 "いらっしゃいませ。 わたし Pandora やくざいしよ。 くすりと その ようきを おいてます。"
+C 0x80F6 el saludo, y espera
+L 0x80F9 botica_p1
+L 0x80FB un_articulo_de_botica sigue ensenando
+C 0x80FD que articulo
+C 0x8100 limpia el nombre del articulo
+C 0x8103 un texto vacio
+C 0x8106 el primer byte es la fila
+C 0x8109 articulos de la botica
+C 0x810F DE, el numero A de la lista
+C 0x8113 el precio, o el numero tecleado
+C 0x8118 el precio, o el numero tecleado
+C 0x811D lo escribe
+C 0x8120 "です。 どなたが おかいに なりますか ?"
+C 0x8123 lo escribe
+C 0x8126 A, del 1 al 5; 6 se va; FFh, otra cosa
+L 0x8137 un_articulo_de_botica_p1
+C 0x8137 cual del grupo
+C 0x813A acarreo, si no tiene bastante
+C 0x813D sigue ensenando
+C 0x813F A, quien se lo pone
+C 0x8142 quien se lo queda
+C 0x814C sigue ensenando
+C 0x814E IX, los datos del numero A
+C 0x8151 que articulo
+C 0x8158 sin frasco no hay pocima
+C 0x815F cinco filas
+C 0x8162 un texto vacio
+C 0x8165 el primer byte es la fila
+C 0x816B lo escribe
+C 0x816E "は すでに ようきを もっています。"
+C 0x8171 lo escribe
+C 0x8174 pone [ANY KEY] y espera una tecla
+C 0x8177 cinco filas
+C 0x817A "[ANY KEY] Next Item [L] Leave"
+C 0x817D el primer byte es la fila
+C 0x8181 sigue ensenando
+L 0x8184 compra_el_frasco
+C 0x8184 sus pocimas: 0, ni frasco
+L 0x818A compra_la_pocima
+C 0x818A sus pocimas: 0, ni frasco
+C 0x8191 cinco filas
+C 0x8194 un texto vacio
+C 0x8197 el primer byte es la fila
+C 0x819D lo escribe
+C 0x81A0 "は ようきを もっていません。"
+C 0x81A3 lo escribe
+C 0x81A6 pone [ANY KEY] y espera una tecla
+C 0x81A9 cinco filas
+C 0x81AC "[ANY KEY] Next Item [L] Leave"
+C 0x81AF el primer byte es la fila
+C 0x81B3 sigue ensenando
+L 0x81B6 compra_la_pocima_p1
+C 0x81B6 cinco pocimas es lo mas
+C 0x81BB cinco filas
+C 0x81BE un texto vacio
+C 0x81C1 el primer byte es la fila
+C 0x81C7 lo escribe
+C 0x81CA "の ようきには もうはいりません。"
+C 0x81CD lo escribe
+C 0x81D0 pone [ANY KEY] y espera una tecla
+C 0x81D3 cinco filas
+C 0x81D6 "[ANY KEY] Next Item [L] Leave"
+C 0x81D9 el primer byte es la fila
+C 0x81DD sigue ensenando
+L 0x81E0 compra_la_pocima_p2
+C 0x81E1 sus pocimas: 0, ni frasco
+L 0x81E4 compra_la_pocima_p3
+C 0x81E4 le quita el precio y ensena lo que queda
+C 0x81E7 sigue ensenando
+L 0x81EA compra_la_pocima_p4
+C 0x81EA un paso atras, sin girarse
+B 0x8288 ===== LAS TIENDAS =====
+L 0x8288 armeria Blick Armstrong: armaduras
+C 0x8288 limpia el texto y los mensajes
+C 0x828C IX, los datos del numero A
+C 0x828F su cabeza
+C 0x8293 su ropa
+C 0x8297 el tendero, sin nada en las manos
+C 0x829A "ようこそ いらっしゃいませ。 わたしは Blick Armstrong と もうします。"
+C 0x829D el saludo, y espera
+L 0x82A0 armeria_p1
+L 0x82A2 una_armadura
+C 0x82A4 IX, los datos del numero A
+C 0x82AC su armadura
+C 0x82AF que articulo
+C 0x82B2 limpia el nombre del articulo
+C 0x82B5 articulos de la armeria
+C 0x82B8 nombre y precio
+C 0x82BB A, del 1 al 5; 6 se va; FFh, otra cosa
+L 0x82CB una_armadura_p1
+C 0x82CB cual del grupo
+C 0x82CE acarreo, si no tiene bastante
+C 0x82D3 A, quien se lo pone
+C 0x82D6 quien se lo queda
+C 0x82E2 IX, los datos del numero A
+C 0x82E5 que articulo
+C 0x82E8 su armadura
+C 0x82EB las figuras, como van vestidas ahora
+C 0x82EE le quita el precio y ensena lo que queda
+L 0x82F4 una_armadura_p2
+C 0x82F4 un paso atras, sin girarse
+L 0x82F7 borra_el_mostrador limpia el nombre del articulo
+C 0x82F8 la tabla de los dibujos de los caracteres
+C 0x82FB fila 18, punto 16
+C 0x8302 nada
+C 0x8306 una fila mas abajo
+C 0x830D nada
+L 0x8313 busca_el_articulo DE, el numero A de la lista
+L 0x8316 busca_el_articulo_p1
+L 0x831D busca_el_articulo_p2
+C 0x831F DE, el numero A de la lista
+L 0x8321 busca_el_articulo_p3
+L 0x8452 dibuja_al_tendero el tendero, sin nada en las manos
+C 0x8453 IX, los datos del numero A
+C 0x8456 su arma
+C 0x845A su casco
+C 0x845E su armadura
+C 0x8462 su escudo
+C 0x8466 el tendero, con lo que tenga puesto
+L 0x846A pinta_al_tendero el tendero, con lo que tenga puesto
+C 0x846A la tabla de los dibujos de los caracteres
+C 0x846D fila 13, punto 184
+C 0x8471 a cero
+C 0x8472 cual se dibuja, o en que fila esta la flecha
+C 0x8475 o el casco
+C 0x8478 ropa o armadura
+C 0x847B arma y escudo
+L 0x847F ensena_el_articulo nombre y precio
+C 0x8480 un texto vacio
+C 0x8483 el primer byte es la fila
+C 0x8486 el tendero, con lo que tenga puesto
+C 0x848A que articulo
+C 0x848D DE, el numero A de la lista
+C 0x8491 el precio, o el numero tecleado
+C 0x8496 el precio, o el numero tecleado
+C 0x849B lo escribe
+C 0x849E "です。 どなたが おかいに なりますか ?"
+C 0x84A1 lo escribe
+L 0x84A5 le_llega acarreo, si no tiene bastante
+C 0x84A6 HL, lo que le quedaria
+C 0x84AB cinco filas
+C 0x84AE un texto vacio
+C 0x84B1 el primer byte es la fila
+C 0x84B7 lo escribe
+C 0x84BA "さん おかねが たりません。"
+C 0x84BD lo escribe
+C 0x84C0 pone [ANY KEY] y espera una tecla
+C 0x84C3 cinco filas
+C 0x84C6 "[ANY KEY] Next Item [L] Leave"
+C 0x84C9 el primer byte es la fila
+L 0x84CF le_llega_p1
+L 0x84D1 quien_lo_va_a_llevar A, quien se lo pone
+C 0x84D2 limpia el nombre del articulo
+C 0x84D5 "どなたが おつかいに なりますか ?"
+C 0x84D8 el primer byte es la fila
+C 0x84DB A, del 1 al 5; 6 se va; FFh, otra cosa
+C 0x84DE quien se lo queda
+L 0x84E3 paga le quita el precio y ensena lo que queda
+C 0x84E4 HL, lo que le quedaria
+C 0x84E7 su dinero, byte bajo
+C 0x84EA su dinero, byte alto
+C 0x84ED el dinero de cada uno, en la vista
+L 0x84F2 cuenta_el_dinero HL, lo que le quedaria
+C 0x84F2 cual del grupo
+C 0x84F5 IX, los datos del numero A
+C 0x84F8 su dinero, byte bajo
+C 0x84FB su dinero, byte alto
+C 0x84FE el precio, o el numero tecleado
+C 0x8502 sin acarreo, para restar
+L 0x8506 saluda el saludo, y espera
+C 0x8506 el primer byte es la fila
+C 0x8509 pone [ANY KEY] y espera una tecla
+C 0x850C cinco filas
+C 0x850F el dinero de cada uno, en la vista
+C 0x8512 "[ANY KEY] Next Item [L] Leave"
+C 0x8515 el primer byte es la fila
+L 0x8519 dinero_a_la_vista el dinero de cada uno, en la vista
+C 0x8519 diez filas de doce caracteres
+C 0x851C un texto vacio
+C 0x851F el primer byte es la fila
+C 0x8522 cuantos son en el grupo
+L 0x852A dinero_a_la_vista_p1
+C 0x852C columna 144
+C 0x8532 IX, los datos del numero A
+C 0x8535 en cinco cifras
+C 0x8538 ":"
+C 0x853B lo escribe
+C 0x8542 del numero a la tecla
+C 0x8544 una letra, donde toque
+C 0x8547 un texto vacio
+C 0x854A lo escribe
+L 0x855B espera_ANY_KEY pone [ANY KEY] y espera una tecla
+C 0x855B un texto vacio
+C 0x855E el primer byte es la fila
+C 0x8561 columna 168
+C 0x8566 "[ANY KEY]"
+C 0x8569 lo escribe
+L 0x8580 escudos Hrolf Battershield
+C 0x8580 limpia el texto y los mensajes
+C 0x8584 IX, los datos del numero A
+C 0x8587 su cabeza
+C 0x858B su ropa
+C 0x858F el tendero, sin nada en las manos
+C 0x8592 "おれは この くに いちばんの Shield メーカー Hrolf Battershield だ。 なにか かってけよ。"
+C 0x8595 el saludo, y espera
+L 0x8598 escudos_p1
+L 0x859A un_escudo
+C 0x859C IX, los datos del numero A
+C 0x85A4 su escudo
+C 0x85A7 que articulo
+C 0x85AA limpia el nombre del articulo
+C 0x85AD articulos de los escudos
+C 0x85B0 nombre y precio
+C 0x85B3 A, del 1 al 5; 6 se va; FFh, otra cosa
+L 0x85C3 un_escudo_p1
+C 0x85C3 cual del grupo
+C 0x85C6 acarreo, si no tiene bastante
+C 0x85CB A, quien se lo pone
+C 0x85CE quien se lo queda
+C 0x85D9 Z, si no puede llevar escudo
+C 0x85DE pregunta si la deja; Z, si
+L 0x85E3 un_escudo_p2
+C 0x85E4 quien se lo queda
+C 0x85E7 IX, los datos del numero A
+C 0x85EA que articulo
+C 0x85ED su escudo
+C 0x85F0 las figuras, como van vestidas ahora
+C 0x85F3 le quita el precio y ensena lo que queda
+L 0x85F9 un_escudo_p3
+C 0x85F9 un paso atras, sin girarse
+L 0x868F arma_de_dos_manos Z, si no puede llevar escudo
+C 0x868F quien se lo queda
+C 0x8693 IX, los datos del numero A
+C 0x8697 su arma
+L 0x86A7 deja_el_arma pregunta si la deja; Z, si
+C 0x86A8 cinco filas
+C 0x86AB "あなたの Weaponは りょうてで もつ ものです。 Weaponを てばなしますか ? [Y/N]"
+C 0x86AE el primer byte es la fila
+C 0x86B1 Z, si
+C 0x86B6 cinco filas
+C 0x86B9 "[ANY KEY] Next Item [L] Leave"
+C 0x86BC el primer byte es la fila
+L 0x86C2 deja_el_arma_p1
+L 0x86C4 deja_el_arma_p2
+C 0x86C4 cinco filas
+C 0x86C8 su arma
+C 0x86CB "[ANY KEY] Next Item [L] Leave"
+C 0x86CE el primer byte es la fila
+L 0x8717 tienda_de_armas Darnoc
+C 0x8717 limpia el texto y los mensajes
+C 0x871B IX, los datos del numero A
+C 0x871E su cabeza
+C 0x8722 su ropa
+C 0x8726 el tendero, sin nada en las manos
+C 0x8729 "いらっしゃいませ。 Darnoc ぶき せんもんで ございます。"
+C 0x872C el saludo, y espera
+L 0x872F tienda_de_armas_p1
+L 0x8731 un_arma
+C 0x8733 IX, los datos del numero A
+C 0x873B que articulo
+C 0x873E su arma
+C 0x8741 limpia el nombre del articulo
+C 0x8744 articulos de las armas
+C 0x8747 nombre y precio
+C 0x874A A, del 1 al 5; 6 se va; FFh, otra cosa
+L 0x875A un_arma_p1
+C 0x875A cual del grupo
+C 0x875D acarreo, si no tiene bastante
+C 0x8762 A, quien se lo pone
+C 0x8765 quien se lo queda
+C 0x8770 Z, si el arma es de dos manos y lo lleva
+C 0x8775 pregunta si lo deja; Z, si
+L 0x877A un_arma_p2
+C 0x877B quien se lo queda
+C 0x877E IX, los datos del numero A
+C 0x8781 que articulo
+C 0x8784 su arma
+C 0x8787 las figuras, como van vestidas ahora
+C 0x878A le quita el precio y ensena lo que queda
+L 0x8790 un_arma_p3
+C 0x8790 un paso atras, sin girarse
+L 0x8881 lleva_escudo Z, si el arma es de dos manos y lo lleva
+C 0x8881 que articulo
+L 0x8890 lleva_escudo_p1
+L 0x8894 lleva_escudo_p2
+C 0x8895 quien se lo queda
+C 0x8898 IX, los datos del numero A
+C 0x889C su escudo
+L 0x88A5 deja_el_escudo pregunta si lo deja; Z, si
+C 0x88A6 cinco filas
+C 0x88A9 "Shieldを もっていては この Weaponは つかえません。 Shieldを てばなしますか ? [Y/N]"
+C 0x88AC el primer byte es la fila
+C 0x88AF Z, si
+L 0x88B9 deja_el_escudo_en_la_tienda pregunta si lo deja; Z, si
+C 0x88BA cinco filas
+C 0x88BD "Shieldを もっていては この Weaponは つかえません。 Shieldを てばなしますか ? [Y/N]"
+C 0x88C0 el primer byte es la fila
+C 0x88C3 Z, si
+C 0x88C8 cinco filas
+C 0x88CB "[ANY KEY] Next Item [L] Leave"
+C 0x88CE el primer byte es la fila
+L 0x88D4 deja_el_escudo_en_la_tienda_p1
+L 0x88D6 deja_el_escudo_en_la_tienda_p2
+C 0x88D6 cinco filas
+C 0x88DA su escudo
+C 0x88DD "[ANY KEY] Next Item [L] Leave"
+C 0x88E0 el primer byte es la fila
+L 0x8930 cascos Niels Hjelmersson
+C 0x8930 en la tienda se ven las cabezas; fuera, los cascos
+C 0x8933 limpia el texto y los mensajes
+C 0x8937 IX, los datos del numero A
+C 0x893A su cabeza
+C 0x893E su ropa
+C 0x8942 el tendero, sin nada en las manos
+C 0x8945 "いらっしゃい。 Niels Hjelmersson と もうします。"
+C 0x8948 el saludo, y espera
+L 0x894B cascos_p1
+L 0x894D un_casco
+C 0x894F IX, los datos del numero A
+C 0x8957 su casco
+C 0x895C que articulo
+C 0x895F limpia el nombre del articulo
+C 0x8962 articulos de los cascos
+C 0x8965 nombre y precio
+C 0x8968 A, del 1 al 5; 6 se va; FFh, otra cosa
+L 0x8978 un_casco_p1
+C 0x8978 cual del grupo
+C 0x897B acarreo, si no tiene bastante
+C 0x8980 A, quien se lo pone
+C 0x8983 quien se lo queda
+C 0x898F IX, los datos del numero A
+C 0x8992 que articulo
+C 0x8997 su casco
+C 0x899A las figuras, como van vestidas ahora
+C 0x899D le quita el precio y ensena lo que queda
+L 0x89A3 un_casco_p2
+C 0x89A3 en la tienda se ven las cabezas; fuera, los cascos
+C 0x89A6 un paso atras, sin girarse
+L 0x89A9 quita_y_pone_los_cascos en la tienda se ven las cabezas; fuera, los cascos
+C 0x89AA cuantos son en el grupo
+L 0x89AE quita_y_pone_los_cascos_p1
+C 0x89AF cuantos son en el grupo
+C 0x89B3 del primero al ultimo
+C 0x89B4 IX, los datos del numero A
+C 0x89B7 su cabeza
+C 0x89BB su casco
+C 0x89BE su casco
+C 0x89C1 su cabeza
+C 0x89C7 las figuras, como van vestidas ahora
+L 0x8A67 sastre la tienda ha cerrado
+C 0x8A67 limpia el texto y los mensajes
+C 0x8A6A su cabeza
+C 0x8A6E su ropa
+C 0x8A72 el tendero, sin nada en las manos
+C 0x8A75 "まことに すみません みせは つぶれて しまいました。"
+C 0x8A78 el primer byte es la fila
+C 0x8A7B pone [ANY KEY] y espera una tecla
+L 0x8A7E sale_a_la_calle un paso atras, sin girarse
+C 0x8A7E casco, escudo y dos veces la armadura
+C 0x8A81 cinco filas
+C 0x8A84 "どうも ありがとう ございました。"
+C 0x8A87 el primer byte es la fila
+C 0x8A8A mas larga cuanto mas alto el numero
+C 0x8A90 hacia donde mira: norte, este, sur, oeste
+C 0x8A9C la X
+C 0x8AA0 la X
+C 0x8AA8 la Y
+C 0x8AAC la Y
+C 0x8AB0 otra vuelta: dibuja y espera una tecla
+L 0x8AB3 suma_la_defensa casco, escudo y dos veces la armadura
+C 0x8AB3 cuantos son en el grupo
+L 0x8AB7 suma_la_defensa_p1
+C 0x8AB8 cuantos son en el grupo
+C 0x8ABC del primero al ultimo
+C 0x8ABD IX, los datos del numero A
+C 0x8AC0 su casco
+L 0x8AC8 suma_la_defensa_p2
+C 0x8AC8 su escudo
+C 0x8ACB su armadura
+C 0x8ACE su armadura
+C 0x8AD1 su defensa
+L 0x8AF1 elige_comprador A, del 1 al 5; 6 se va; FFh, otra cosa
+C 0x8AF7 L
+C 0x8AFB ¿"L"?
+C 0x8AFF ¿"6"?
+C 0x8B03 ¿"1"?
+C 0x8B07 de la tecla al numero
+C 0x8B0A cuantos son en el grupo
+L 0x8B12 otra_tecla
+C 0x8B12 si
+L 0x8B15 se_va
+B 0x8B18 ===== LOS LETREROS DE LA CALLE =====
+L 0x8B18 letrero_GATE
+C 0x8B18 "GATE"
+C 0x8B1B centrado, dentro de la vista
+L 0x8B1F letrero_GATE_derecha
+C 0x8B1F "GATE >"
+C 0x8B22 centrado, dentro de la vista
+L 0x8B26 letrero_GATE_izquierda
+C 0x8B26 "< GATE"
+C 0x8B29 centrado, dentro de la vista
+L 0x8B2D letrero_PHYSICKER
+C 0x8B2D "PHYSICKER"
+C 0x8B30 centrado, dentro de la vista
+L 0x8B34 letrero_ARENA
+C 0x8B34 "ARENA"
+C 0x8B37 centrado, dentro de la vista
+L 0x8B3B letrero_ARENA_derecha
+C 0x8B3B "ARENA >"
+C 0x8B3E centrado, dentro de la vista
+L 0x8B42 letrero_ARENA_izquierda
+C 0x8B42 "< ARENA"
+C 0x8B45 centrado, dentro de la vista
+L 0x8B49 letrero_MARKET_derecha
+C 0x8B49 "MARKET >"
+C 0x8B4C centrado, dentro de la vista
+L 0x8B50 letrero_MARKET_izquierda
+C 0x8B50 "< MARKET"
+C 0x8B53 centrado, dentro de la vista
+L 0x8B57 letrero_del_pozo
+C 0x8B57 "いどが"
+C 0x8B5A centrado, dentro de la vista
+C 0x8B5D "むこうに みえる。"
+C 0x8B60 centrado, dentro de la vista
+L 0x8B64 letrero_THE_WALL
+C 0x8B64 "THE WALL"
+C 0x8B67 centrado, dentro de la vista
+L 0x8B6B letrero_TEMPLE
+C 0x8B6B "TEMPLE"
+C 0x8B6E centrado, dentro de la vista
+L 0x8B72 letrero_CEMETERY
+C 0x8B72 "CEMETERY"
+C 0x8B75 centrado, dentro de la vista
+L 0x8B79 dentro_del_cementerio
+C 0x8B79 "+ CEMETERY +"
+C 0x8B7C centrado, dentro de la vista
+L 0x8B80 letrero_DO_NOT_ENTER
+C 0x8B80 "DO NOT"
+C 0x8B83 centrado, dentro de la vista
+C 0x8B86 "ENTER !!"
+C 0x8B89 centrado, dentro de la vista
+L 0x8B8D letrero_JAIL
+C 0x8B8D "JAIL"
+C 0x8B90 centrado, dentro de la vista
+L 0x8B94 letrero_EXIT
+C 0x8B94 "EXIT"
+C 0x8B97 centrado, dentro de la vista
+L 0x8B9B letrero_EXIT_derecha
+C 0x8B9B "EXIT >"
+C 0x8B9E centrado, dentro de la vista
+L 0x8BA2 letrero_EXIT_izquierda
+C 0x8BA2 "< EXIT"
+C 0x8BA5 centrado, dentro de la vista
+L 0x8BA9 letrero_celda_1
+C 0x8BA9 "CELL #1"
+C 0x8BAC centrado, dentro de la vista
+L 0x8BB0 letrero_celda_2
+C 0x8BB0 "CELL #2"
+C 0x8BB3 centrado, dentro de la vista
+L 0x8BB7 letrero_celda_3
+C 0x8BB7 "CELL #3"
+C 0x8BBA centrado, dentro de la vista
+L 0x8BBE letrero_celda_4
+C 0x8BBE "CELL #4"
+C 0x8BC1 centrado, dentro de la vista
+L 0x8BC5 letrero_UTSURO_INN
+C 0x8BC5 "UTSURO INN"
+C 0x8BC8 centrado, dentro de la vista
+L 0x8BCC letrero_cuarto_1
+C 0x8BCC "ROOM #1"
+C 0x8BCF centrado, dentro de la vista
+L 0x8BD3 letrero_cuarto_2
+C 0x8BD3 "ROOM #2"
+C 0x8BD6 centrado, dentro de la vista
+L 0x8BDA letrero_cuarto_3
+C 0x8BDA "ROOM #3"
+C 0x8BDD centrado, dentro de la vista
+L 0x8BE1 letrero_cuarto_4
+C 0x8BE1 "ROOM #4"
+C 0x8BE4 centrado, dentro de la vista
+L 0x8BE8 letrero_ARMOR
+C 0x8BE8 "ARMOR"
+C 0x8BEB centrado, dentro de la vista
+L 0x8BEF letrero_SHIELDS
+C 0x8BEF "SHIELDS"
+C 0x8BF2 centrado, dentro de la vista
+L 0x8BF6 letrero_WEAPONS
+C 0x8BF6 "WEAPONS"
+C 0x8BF9 centrado, dentro de la vista
+L 0x8BFD letrero_HELMS
+C 0x8BFD "HELMS"
+C 0x8C00 centrado, dentro de la vista
+L 0x8C04 letrero_TAILOR
+C 0x8C04 "TAILOR"
+C 0x8C07 centrado, dentro de la vista
+L 0x8C0B letrero_BANK
+C 0x8C0B "BANK"
+C 0x8C0E centrado, dentro de la vista
+L 0x8C12 letrero_ARNOLDS_PUB
+C 0x8C12 "ARNOLD'S PUB"
+C 0x8C15 centrado, dentro de la vista
+L 0x8C19 letrero_TOMS_GROG
+C 0x8C19 "TOM'S GROG"
+C 0x8C1C centrado, dentro de la vista
+L 0x8C20 letrero_GRUB
+C 0x8C20 "GRUB"
+C 0x8C23 centrado, dentro de la vista
+L 0x8C27 letrero_SURGERY
+C 0x8C27 ahi no puede venir nadie
+C 0x8C2A "SURGERY"
+C 0x8C2D centrado, dentro de la vista
+L 0x8C31 letrero_EXAMINATIONS
+C 0x8C31 "EXAMINATIONS"
+C 0x8C34 centrado, dentro de la vista
+L 0x8C38 letrero_DRUGS
+C 0x8C38 "DRUGS"
+C 0x8C3B centrado, dentro de la vista
+L 0x8C3F letrero_PATIENTS
+C 0x8C3F "PATIENTS"
+C 0x8C42 centrado, dentro de la vista
+L 0x8C46 puerta_abierta
+C 0x8C46 a cero
+C 0x8C47 lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+L 0x8C4B la_pista Iro ikkai zutsu, cada color una vez; y aparece en otro sitio
+C 0x8C4B "いろ いっかいづつ.."
+C 0x8C4E centrado, dentro de la vista
+C 0x8C53 la X
+C 0x8C58 la Y
+L 0x8C5C puerta_de_la_ciudad aun no se puede salir
+C 0x8C5C "GATE"
+C 0x8C5F centrado, dentro de la vista
+C 0x8C62 "まだ まちを でることは できません。"
+C 0x8C65 el primer byte es la fila
+C 0x8C68 para guardar, Q; y cierra el paso
+L 0x8C6C puerta_del_templo aun no se puede entrar
+C 0x8C6C "TEMPLE"
+C 0x8C6F centrado, dentro de la vista
+C 0x8C72 "まだ Templeには はいれません。"
+C 0x8C75 el primer byte es la fila
+C 0x8C78 para guardar, Q; y cierra el paso
+L 0x8C7C puerta_de_la_arena aun no se puede entrar
+C 0x8C7C "ARENA"
+C 0x8C7F centrado, dentro de la vista
+C 0x8C82 "まだ Arenaには はいれません。"
+C 0x8C85 el primer byte es la fila
+C 0x8C88 para guardar, Q; y cierra el paso
+L 0x8C8C acuerdate_de_guardar para guardar, Q; y cierra el paso
+C 0x8C8C "セーブの ときは [Q]uit (セーブ)を"
+C 0x8C8F el primer byte es la fila
+C 0x8C92 "おして ください。"
+C 0x8C95 el primer byte es la fila
+C 0x8C9A lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+B 0x8C9E ===== ESCRIBIR =====
+L 0x8C9E escribe_una_letra una letra, donde toque
+C 0x8CA2 cambia entre hiragana y katakana
+C 0x8CA7 los codigos del katakana, a los del hiragana
+C 0x8CAA linea nueva
+C 0x8CB5 por 8
+C 0x8CC4 por 32
+C 0x8CDA de la forma a su color, en la VRAM
+C 0x8CDE el color de las letras
+L 0x8CE7 letra_siguiente
+L 0x8CEF letra_siguiente_p1
+L 0x8CF4 linea_nueva
+C 0x8CFB ocho lineas mas abajo
+L 0x8D02 cambia_de_kana
+C 0x8D02 FFh, katakana; 0, hiragana
+C 0x8D06 FFh, katakana; 0, hiragana
+L 0x8D0B hiragana los codigos del katakana, a los del hiragana
+C 0x8D0B ¿negativo?
+C 0x8D0F FFh, katakana; 0, hiragana
+C 0x8D12 en hiragana
+L 0x8D22 hiragana_p1
+L 0x8D25 escribe_un_mensaje el primer byte es la fila
+C 0x8D27 los bits altos, abajo
+C 0x8D2D columna 8
+L 0x8D32 escribe_un_mensaje_p1
+C 0x8D35 una letra, donde toque
+B 0x8FBA ===== LA VISTA EN TRES DIMENSIONES =====
+L 0x8FBA marcos las cuatro ventanas
+C 0x8FBA SCREEN 2, todo negro
+C 0x8FC2 una raya, en la columna D
+C 0x8FCA una raya, en la columna D
+C 0x8FD2 una raya, en la columna D
+C 0x8FDA una raya, en la linea E
+C 0x8FE2 una raya, en la linea E
+C 0x8FEA una raya, en la linea E
+C 0x8FF2 una raya, en la linea E
+L 0x8FF6 pantalla_en_blanco SCREEN 2, todo negro
+C 0x900E la tabla de los colores
+C 0x9017 la tabla de los colores
+C 0x901A la tabla de los dibujos de los caracteres
+C 0x901E sin acarreo, para restar
+C 0x9021 de la forma a su color, en la VRAM
+L 0x9055 raya_horizontal una raya, en la linea E
+C 0x9058 entre 8
+C 0x905E cuantos puntos, o lo que se mezcla
+C 0x9064 por donde va la raya
+C 0x906C los bits desde ese punto
+C 0x906F A, en la pantalla
+C 0x907A los bits desde ese punto
+C 0x907E A, en la pantalla
+C 0x9081 cuantos puntos, o lo que se mezcla
+C 0x9087 por donde va la raya
+L 0x908A raya_de_caracteres
+C 0x908C un caracter a la derecha
+C 0x9091 A, en la pantalla
+L 0x9098 mascara_del_punto los bits desde ese punto
+L 0x909A mascara_del_punto_p1
+C 0x909D entre 2
+L 0x90A2 mascara_del_punto_p2
+L 0x90A4 escribe_un_byte A, en la pantalla
+C 0x90A5 la tabla de los dibujos de los caracteres
+L 0x90AD direccion_del_punto
+C 0x90B4 5 veces
+L 0x90B6 direccion_del_punto_p1
+C 0x90B6 por treinta y dos... y por ocho
+C 0x90BF la linea dentro del caracter
+C 0x90C7 y la columna
+L 0x90CC raya_vertical una raya, en la columna D
+C 0x90CE cuantos puntos, o lo que se mezcla
+C 0x90D5 por donde va la raya
+L 0x90DF raya_vertical_p1
+C 0x90E2 entre 2
+L 0x90E7 raya_vertical_p2
+C 0x90EA la mascara de un punto
+C 0x90F5 por donde va la raya
+L 0x90F8 raya_vertical_p3
+C 0x90F8 la mascara de un punto
+C 0x90FC A, en la pantalla
+C 0x9107 entre 8
+C 0x910F por donde va la raya
+L 0x9116 raya_vertical_p4
+C 0x9116 una fila mas abajo
+C 0x911A la mascara de un punto
+C 0x9131 una fila mas abajo
+C 0x9135 la mascara de un punto
+L 0x913C borra_la_vista limpia el dibujo y el texto
+C 0x913C limpia el texto y los mensajes
+L 0x913F borra_el_dibujo diez filas de doce caracteres
+C 0x913F la tabla de los sprites
+C 0x914B la tabla de los dibujos de los caracteres
+C 0x914E fila 1, punto 144
+C 0x9156 10 veces
+L 0x9158 borra_el_dibujo_p1
+C 0x915C nada
+C 0x9165 de la forma a su color, en la VRAM
+C 0x9169 su color
+C 0x916A 10 veces
+L 0x916F borra_el_dibujo_p2
+C 0x917C la tabla de los nombres
+L 0x9194 reparte_los_numeros_de_caracter
+L 0x9197 reparte_los_numeros_de_caracter_p1
+L 0x9199 reparte_los_numeros_de_caracter_p2
+C 0x919A numeros seguidos, de diez en diez
+C 0x919F la casilla siguiente
+L 0x91A9 borra_lo_de_abajo limpia el texto y los mensajes
+C 0x91AC cinco filas
+L 0x91B0 borra_el_texto
+C 0x91B2 la tabla de los dibujos de los caracteres
+C 0x91B5 fila 12, punto 144
+L 0x91B9 borra_el_texto_p1
+C 0x91BA nada
+C 0x91C2 de la forma a su color, en la VRAM
+C 0x91C6 su color
+C 0x91CA nada
+C 0x91D0 una fila mas abajo
+L 0x91D7 borra_los_mensajes cinco filas
+C 0x91D7 la tabla de los dibujos de los caracteres
+C 0x91DA fila 18, punto 16
+C 0x91DE 5 veces
+L 0x91E0 borra_los_mensajes_p1
+C 0x91E1 nada
+C 0x91E9 una fila mas abajo
+L 0x91F0 techo_en_punta las rayas del techo
+C 0x91F0 fila 1, punto 152
+C 0x91F3 la tabla de los dibujos de los caracteres
+C 0x91F7 4 veces
+L 0x91F9 techo_en_punta_p1
+C 0x9207 una fila mas abajo y un caracter a la derecha
+C 0x9217 fila 1, punto 224
+C 0x921A la tabla de los dibujos de los caracteres
+C 0x921E 4 veces
+L 0x9220 techo_en_punta_p2
+C 0x9223 diagonales
+C 0x922E una fila mas abajo y un caracter a la izquierda
+L 0x923F rayas_del_techo
+C 0x9245 una raya, en la linea E
+C 0x924E una raya, en la linea E
+C 0x9257 una raya, en la linea E
+C 0x9260 una raya, en la linea E
+L 0x9264 suelo_en_punta las rayas del suelo
+C 0x9264 fila 10, punto 152
+C 0x9267 la tabla de los dibujos de los caracteres
+C 0x926B 4 veces
+L 0x926D suelo_en_punta_p1
+C 0x9270 diagonales
+C 0x927E sin acarreo, para restar
+C 0x928D fila 10, punto 224
+C 0x9290 la tabla de los dibujos de los caracteres
+C 0x9294 4 veces
+L 0x9296 suelo_en_punta_p2
+C 0x92A7 sin acarreo, para restar
+L 0x92B7 rayas_del_suelo
+C 0x92BD una raya, en la linea E
+C 0x92C6 una raya, en la linea E
+C 0x92CF una raya, en la linea E
+C 0x92D8 una raya, en la linea E
+L 0x92DC dibuja_lo_que_ve techo, suelo y muros
+C 0x92DC limpia el dibujo y el texto
+C 0x92DF el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x92E4 en la torre, sin techo
+C 0x92E9 las rayas del techo
+C 0x92EC las rayas del suelo
+L 0x92EF dibuja_lo_que_ve_p1
+C 0x92F5 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x92F8 la torre
+C 0x92FF el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x9302 en la ciudad
+L 0x9306 dibuja_lo_que_ve_p2
+C 0x9306 la tabla de los colores
+L 0x931C mira_alrededor
+C 0x931C el mapa da la vuelta: de un borde se pasa al otro
+C 0x931F que hay aqui y quien espera
+C 0x9322 adelante, y los lados de cada una
+L 0x9326 deja_en_su_sitio el mapa da la vuelta: de un borde se pasa al otro
+C 0x9326 la X
+C 0x932B la X
+C 0x932F la Y
+C 0x9334 la Y
+C 0x933C la casilla: Y por dieciseis, mas X
+C 0x933F el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x9344 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x9347 hacia donde mira: norte, este, sur, oeste
+C 0x934C hacia donde mira: norte, este, sur, oeste
+C 0x9353 que dos bits son los de enfrente
+C 0x9359 los de la izquierda
+C 0x9360 los de la derecha
+C 0x9366 los de detras
+L 0x936A lee_la_casilla que hay aqui y quien espera
+C 0x936D la casilla: Y por dieciseis, mas X
+C 0x9371 el piso: 0 la ciudad, 1 a 5 bajo tierra, 6 los colores, 7 la torre
+C 0x9376 donde esta en el mapa
+C 0x9379 de la ROM a la copia de la RAM
+C 0x9381 que casilla es
+C 0x938B quien espera en esta casilla
+L 0x938F mira_cuatro_casillas adelante, y los lados de cada una
+C 0x938F los cuatro muros de enfrente
+C 0x9393 donde esta en el mapa
+L 0x9398 una_casilla_mas_alla
+C 0x9399 que dos bits son los de enfrente
+C 0x939C los que se miran ahora
+C 0x939F dos bits
+C 0x93A2 enfrente
+C 0x93A5 los de la derecha
+C 0x93A8 los que se miran ahora
+C 0x93AB dos bits
+C 0x93AE a la derecha
+C 0x93B1 los de la izquierda
+C 0x93B4 los que se miran ahora
+C 0x93B7 dos bits
+C 0x93BA a la izquierda
+C 0x93C1 que dos bits son los de enfrente
+C 0x93C4 los que se miran ahora
+C 0x93C7 dos bits
+C 0x93CA detras, a la derecha
+C 0x93D2 dos bits
+C 0x93D5 detras, a la izquierda
+C 0x93E1 los cuatro muros de enfrente
+C 0x93E4 lo que tiene delante: 0 nada, 1 puerta secreta, 2 muro, 3 puerta
+C 0x93E9 donde esta en el mapa
+C 0x93EC los de detras
+C 0x93EF los que se miran ahora
+C 0x93F2 dos bits
+L 0x93FB hay_puerta_secreta
+C 0x93FB los cuatro muros de enfrente
+C 0x93FE una puerta secreta
+L 0x9404 hay_puerta_secreta_p1
+C 0x9404 los cuatro muros de la derecha
+C 0x9407 una puerta secreta
+L 0x940D hay_puerta_secreta_p2
+C 0x940D los cuatro muros de la izquierda
+C 0x9410 una puerta secreta
+L 0x9416 hay_puerta_secreta_p3
+C 0x9417 1, hay una puerta secreta al lado
+L 0x941B muro_de_ese_lado dos bits
+C 0x941B los que se miran ahora
+L 0x9421 muro_de_ese_lado_p1
+L 0x9428 muro_de_ese_lado_p2
+L 0x942B da_un_paso_a_un_lado
+L 0x9431 da_un_paso_al_otro_lado
+L 0x9437 da_un_paso_adelante
+C 0x9438 un paso hacia
+L 0x943B da_un_paso_adelante_p1
+C 0x943B hacia donde mira: norte, este, sur, oeste
+C 0x943E por 2
+L 0x9456 una_al_norte
+L 0x945C una_al_este
+C 0x945E una columna mas
+C 0x945F sin salir de la fila: da la vuelta
+L 0x946A una_al_sur
+L 0x9470 una_al_oeste
+C 0x9472 una columna menos
+C 0x9473 sin salir de la fila: da la vuelta
+L 0x947E dibuja_los_muros
+L 0x9488 lado_derecho
+C 0x948B si habia muro, ya esta
+L 0x9494 lado_izquierdo
+C 0x9497 si habia muro, ya esta
+L 0x94A0 enfrente
+C 0x94A0 los cuatro muros de enfrente
+C 0x94A3 nada enfrente
+L 0x94AA si_enfrente_esta_abierto
+L 0x94B4 segundo_a_la_derecha
+C 0x94B7 si habia muro, ya esta
+L 0x94C0 segundo_a_la_izquierda
+C 0x94C3 si habia muro, ya esta
+L 0x94CC segundo_enfrente
+C 0x94CC los cuatro muros de enfrente
+C 0x94CF nada a dos pasos
+L 0x94D6 si_el_segundo_esta_abierto
+L 0x94E0 tercero_a_la_derecha
+C 0x94E3 si habia muro, ya esta
+L 0x94EC tercero_a_la_izquierda
+C 0x94EF si habia muro, ya esta
+L 0x94F8 tercero_enfrente
+C 0x94F8 los cuatro muros de enfrente
+C 0x94FB nada a tres
+L 0x9502 tercero_enfrente_p1
+L 0x950C cuarto_a_la_derecha
+L 0x9514 cuarto_a_la_izquierda
+L 0x951C muro_pegado
+C 0x951C segun sea muro, puerta secreta o puerta
+C 0x9527 C columnas por B filas
+C 0x9532 las otras dos filas
+C 0x9535 los cuatro muros de enfrente
+C 0x9538 una puerta: con su adorno
+C 0x953C la tabla de los nombres
+C 0x9547 HL, donde empieza el dibujo en tres dimensiones
+C 0x954A fila 5, punto 16
+C 0x9550 adorno de la puerta
+C 0x955A de la forma a su color, en la VRAM
+C 0x955E su color
+C 0x955F el color de las puertas
+L 0x9568 muro_pegado_p1
+C 0x9568 ya esta: no hace falta mirar mas lejos
+L 0x9573 pinta_un_muro C columnas por B filas
+C 0x9578 los numeros de caracter, para pintarlo
+L 0x957C raya_de_arriba_del_muro
+C 0x957F cuantas columnas
+C 0x9582 HL, donde empieza el dibujo en tres dimensiones
+C 0x9586 ocho lineas del color del muro
+C 0x958B la tabla de los nombres
+L 0x9590 numera_el_muro los numeros de caracter, para pintarlo
+L 0x9591 numera_el_muro_p1
+C 0x9593 cuantas columnas
+L 0x9598 numera_el_muro_p2
+C 0x95A2 un renglon de la pantalla
+L 0x95A9 pinta_la_parte_de_abajo las otras dos filas
+C 0x95AE los numeros de caracter, para pintarlo
+L 0x95B2 muro_a_dos_pasos
+C 0x95B2 segun sea muro, puerta secreta o puerta
+C 0x95BD C columnas por B filas
+C 0x95C0 ya esta: no hace falta mirar mas lejos
+L 0x95C3 muro_a_tres_pasos
+C 0x95C3 segun sea muro, puerta secreta o puerta
+C 0x95CE C columnas por B filas
+C 0x95D1 ya esta: no hace falta mirar mas lejos
+L 0x95D4 muro_al_fondo
+C 0x95D4 los cuatro muros de enfrente
+C 0x95D7 nada al fondo
+C 0x95D9 segun sea muro, puerta secreta o puerta
+C 0x95DC HL, donde empieza el dibujo en tres dimensiones
+C 0x95DF los cuatro muros de la izquierda
+C 0x95E2 ese lado esta abierto
+C 0x95E5 lo que hay detras de los huecos de la izquierda
+C 0x95E8 no hay
+L 0x95EB muro_al_fondo_p1
+C 0x95EE la punta donde se juntan dos muros
+C 0x95F4 la punta donde se juntan dos muros
+L 0x95F9 muro_al_fondo_p2
+C 0x95FA fila 5, punto 36
+C 0x9600 medio caracter, sin borrar el otro medio
+C 0x9603 la otra mitad, una fila mas abajo
+C 0x9609 medio caracter, sin borrar el otro medio
+L 0x960D muro_al_fondo_p3
+C 0x960D los cuatro muros de la derecha
+C 0x9610 ese lado esta abierto
+C 0x9613 lo que hay detras de los huecos de la derecha
+C 0x9616 no hay
+L 0x9619 muro_al_fondo_p4
+C 0x961C la punta donde se juntan dos muros
+C 0x9622 la punta donde se juntan dos muros
+L 0x9627 muro_al_fondo_p5
+C 0x9627 fila 5, punto 44
+C 0x962D medio caracter, sin borrar el otro medio
+C 0x9630 la otra mitad, una fila mas abajo
+C 0x9636 medio caracter, sin borrar el otro medio
+L 0x9639 muro_al_fondo_p6
+C 0x9639 ya esta: no hace falta mirar mas lejos
+L 0x963C mezcla_un_trozo medio caracter, sin borrar el otro medio
+C 0x963D cuantos puntos, o lo que se mezcla
+L 0x9642 mezcla_un_trozo_p1
+C 0x9646 cuantos puntos, o lo que se mezcla
+C 0x964E de la forma a su color, en la VRAM
+C 0x9652 su color
+C 0x9659 de que color
+L 0x9666 pinta_un_pico la punta donde se juntan dos muros
+C 0x9668 de la forma a su color, en la VRAM
+C 0x966C su color
+C 0x966F de que color
+L 0x9678 pinta_un_pico_p1
+L 0x9689 muro_derecho_1
+C 0x9689 los cuatro muros de la derecha
+C 0x968C ese lado esta abierto
+C 0x968E segun sea muro, puerta secreta o puerta
+C 0x9691 HL, donde empieza el dibujo en tres dimensiones
+C 0x9694 fila 1, punto 72
+C 0x9698 un caracter en cuesta
+C 0x969B siete filas mas abajo
+C 0x969F ocho lineas del color del muro
+C 0x96A2 HL, una fila mas abajo
+C 0x96A5 ocho lineas del color del muro
+C 0x96A8 HL, una fila mas abajo
+C 0x96AB un caracter en cuesta
+C 0x96B6 C columnas por B filas
+C 0x96B9 ya esta: no hace falta mirar mas lejos
+L 0x96BC muro_derecho_2
+C 0x96BC los cuatro muros de la derecha
+C 0x96BF ese lado esta abierto
+C 0x96C1 segun sea muro, puerta secreta o puerta
+C 0x96C4 HL, donde empieza el dibujo en tres dimensiones
+C 0x96C7 fila 2, punto 64
+C 0x96CB un caracter en cuesta
+C 0x96CE una fila mas abajo y un caracter a la izquierda
+C 0x96D2 un caracter en cuesta
+C 0x96D5 un caracter a la derecha
+C 0x96D9 ocho lineas del color del muro
+C 0x96DC fila 4, punto 248
+C 0x96E0 un caracter en cuesta
+C 0x96E3 un caracter a la derecha
+C 0x96E7 ocho lineas del color del muro
+C 0x96EA una fila mas abajo
+C 0x96EE un caracter en cuesta
+C 0x96F9 C columnas por B filas
+C 0x96FC ya esta: no hace falta mirar mas lejos
+L 0x96FF muro_derecho_3
+C 0x96FF los cuatro muros de la derecha
+C 0x9702 ese lado esta abierto
+C 0x9704 segun sea muro, puerta secreta o puerta
+C 0x9707 HL, donde empieza el dibujo en tres dimensiones
+C 0x970A fila 4, punto 48
+C 0x970E un caracter en cuesta
+C 0x9711 tres filas mas abajo
+C 0x9715 un caracter en cuesta
+C 0x9720 C columnas por B filas
+C 0x9723 ya esta: no hace falta mirar mas lejos
+L 0x9726 muro_derecho_4
+C 0x9726 los cuatro muros de la derecha
+C 0x9729 ese lado esta abierto
+C 0x972B segun sea muro, puerta secreta o puerta
+C 0x972E HL, donde empieza el dibujo en tres dimensiones
+C 0x9732 fila 5, punto 40
+C 0x9736 pico del fondo A
+C 0x9739 la punta donde se juntan dos muros
+C 0x973C fila 1, punto 4
+C 0x9743 la punta donde se juntan dos muros
+L 0x9752 pinta_el_pico la punta donde se juntan dos muros
+C 0x9753 4 veces
+L 0x9755 pinta_el_pico_p1
+C 0x9764 de la forma a su color, en la VRAM
+C 0x9768 su color
+C 0x976C de que color
+L 0x9774 muro_izquierdo_1
+C 0x9774 los cuatro muros de la izquierda
+C 0x9777 ese lado esta abierto
+C 0x9779 segun sea muro, puerta secreta o puerta
+C 0x977C HL, donde empieza el dibujo en tres dimensiones
+C 0x977F HL, una fila mas abajo
+C 0x9782 un caracter en cuesta
+C 0x9785 siete filas mas abajo
+C 0x9789 ocho lineas del color del muro
+C 0x978C HL, una fila mas abajo
+C 0x978F ocho lineas del color del muro
+C 0x9792 HL, una fila mas abajo
+C 0x9795 un caracter en cuesta
+C 0x97A0 C columnas por B filas
+C 0x97A3 ya esta: no hace falta mirar mas lejos
+L 0x97A6 muro_izquierdo_2
+C 0x97A6 los cuatro muros de la izquierda
+C 0x97A9 ese lado esta abierto
+C 0x97AB segun sea muro, puerta secreta o puerta
+C 0x97AE HL, donde empieza el dibujo en tres dimensiones
+C 0x97B1 fila 2, punto 8
+C 0x97B5 un caracter en cuesta
+C 0x97B8 una fila mas abajo
+C 0x97BC ocho lineas del color del muro
+C 0x97BF un caracter a la derecha
+C 0x97C3 un caracter en cuesta
+C 0x97C6 fila 4, punto 248
+C 0x97CA ocho lineas del color del muro
+C 0x97CD un caracter a la derecha
+C 0x97D1 un caracter en cuesta
+C 0x97D4 una fila mas abajo y un caracter a la izquierda
+C 0x97D8 un caracter en cuesta
+C 0x97E3 C columnas por B filas
+C 0x97E6 ya esta: no hace falta mirar mas lejos
+L 0x97E9 muro_izquierdo_3
+C 0x97E9 los cuatro muros de la izquierda
+C 0x97EC ese lado esta abierto
+C 0x97EE segun sea muro, puerta secreta o puerta
+C 0x97F1 HL, donde empieza el dibujo en tres dimensiones
+C 0x97F4 fila 4, punto 24
+C 0x97F8 un caracter en cuesta
+C 0x97FB tres filas mas abajo
+C 0x97FF un caracter en cuesta
+C 0x980A C columnas por B filas
+C 0x980D ya esta: no hace falta mirar mas lejos
+L 0x9810 muro_izquierdo_4
+C 0x9810 los cuatro muros de la izquierda
+C 0x9813 ese lado esta abierto
+C 0x9815 segun sea muro, puerta secreta o puerta
+C 0x9818 HL, donde empieza el dibujo en tres dimensiones
+C 0x981C fila 5, punto 32
+C 0x9820 pico del fondo B
+C 0x9823 la punta donde se juntan dos muros
+C 0x9826 fila 1, punto 4
+C 0x982D la punta donde se juntan dos muros
+L 0x983C hueco_derecho_1
+C 0x983C lo que hay detras de los huecos de la derecha
+C 0x983F no hay
+C 0x9841 segun sea muro, puerta secreta o puerta
+C 0x9844 HL, donde empieza el dibujo en tres dimensiones
+C 0x9847 fila 8, punto 72
+C 0x984B ocho lineas del color del muro
+C 0x984E HL, una fila mas abajo
+C 0x9851 ocho lineas del color del muro
+C 0x985C C columnas por B filas
+C 0x985F ya esta: no hace falta mirar mas lejos
+L 0x9862 hueco_derecho_1_lejos
+C 0x9866 segun sea muro, puerta secreta o puerta
+C 0x9871 C columnas por B filas
+C 0x9874 ya esta: no hace falta mirar mas lejos
+L 0x9877 hueco_derecho_2
+C 0x987B segun sea muro, puerta secreta o puerta
+C 0x9886 C columnas por B filas
+C 0x9889 ya esta: no hace falta mirar mas lejos
+L 0x988C hay_muro_derecho_2
+C 0x988C lo que hay detras de los huecos de la derecha
+C 0x988F no hay
+L 0x9891 hueco_derecho_2_lejos
+C 0x9895 segun sea muro, puerta secreta o puerta
+C 0x98A0 C columnas por B filas
+C 0x98A3 ya esta: no hace falta mirar mas lejos
+L 0x98A6 hueco_derecho_3
+C 0x98AA segun sea muro, puerta secreta o puerta
+C 0x98B5 C columnas por B filas
+C 0x98B8 ya esta: no hace falta mirar mas lejos
+L 0x98BB ret_suelto_1 no llega nadie
+L 0x98BC hay_muro_derecho_3
+C 0x98BC lo que hay detras de los huecos de la derecha
+C 0x98BF no hay
+L 0x98C1 hueco_derecho_3_lejos
+C 0x98C5 segun sea muro, puerta secreta o puerta
+C 0x98C8 HL, donde empieza el dibujo en tres dimensiones
+C 0x98CB fila 5, punto 52
+C 0x98D1 medio caracter
+C 0x98D4 la otra mitad, una fila mas abajo
+C 0x98DA medio caracter
+C 0x98DD ya esta: no hace falta mirar mas lejos
+L 0x98E0 trozo_pequeno medio caracter
+C 0x98E9 de la forma a su color, en la VRAM
+C 0x98ED su color
+C 0x98EE de que color
+L 0x98F9 hueco_derecho_4
+C 0x98FD segun sea muro, puerta secreta o puerta
+C 0x9900 HL, donde empieza el dibujo en tres dimensiones
+L 0x9903 hueco_derecho_4_trozo
+C 0x9903 fila 5, punto 44
+C 0x9909 medio caracter, sin borrar el otro medio
+C 0x990C la otra mitad, una fila mas abajo
+C 0x9912 medio caracter, sin borrar el otro medio
+C 0x9915 ya esta: no hace falta mirar mas lejos
+L 0x9918 hay_muro_derecho_4
+C 0x9918 lo que hay detras de los huecos de la derecha
+C 0x991B no hay
+L 0x991D hueco_izquierdo_1
+C 0x991D lo que hay detras de los huecos de la izquierda
+C 0x9920 no hay
+C 0x9922 segun sea muro, puerta secreta o puerta
+C 0x9925 HL, donde empieza el dibujo en tres dimensiones
+C 0x9928 fila 8, punto 0
+C 0x992C ocho lineas del color del muro
+C 0x992F HL, una fila mas abajo
+C 0x9932 ocho lineas del color del muro
+C 0x993D C columnas por B filas
+C 0x9940 ya esta: no hace falta mirar mas lejos
+L 0x9943 hueco_izquierdo_2
+C 0x9947 segun sea muro, puerta secreta o puerta
+C 0x9952 C columnas por B filas
+C 0x9955 ya esta: no hace falta mirar mas lejos
+L 0x9958 hueco_izquierdo_1_lejos
+C 0x995C segun sea muro, puerta secreta o puerta
+C 0x9967 C columnas por B filas
+L 0x996B hay_muro_izquierdo_2
+C 0x996B lo que hay detras de los huecos de la izquierda
+C 0x996E no hay
+L 0x9970 hueco_izquierdo_3
+C 0x9974 segun sea muro, puerta secreta o puerta
+C 0x997F C columnas por B filas
+C 0x9982 ya esta: no hace falta mirar mas lejos
+L 0x9985 hueco_izquierdo_2_lejos
+C 0x9989 segun sea muro, puerta secreta o puerta
+C 0x9994 C columnas por B filas
+L 0x9998 hay_muro_izquierdo_3
+C 0x9998 lo que hay detras de los huecos de la izquierda
+C 0x999B no hay
+L 0x999D hueco_izquierdo_4
+C 0x99A1 segun sea muro, puerta secreta o puerta
+C 0x99A4 HL, donde empieza el dibujo en tres dimensiones
+L 0x99A7 hueco_izquierdo_4_trozo
+C 0x99A7 fila 5, punto 36
+C 0x99AD medio caracter, sin borrar el otro medio
+C 0x99B0 la otra mitad, una fila mas abajo
+C 0x99B6 medio caracter, sin borrar el otro medio
+C 0x99B9 ya esta: no hace falta mirar mas lejos
+L 0x99BC ret_suelto_2 no llega nadie
+L 0x99BD hueco_izquierdo_3_lejos
+C 0x99C1 segun sea muro, puerta secreta o puerta
+C 0x99C4 HL, donde empieza el dibujo en tres dimensiones
+C 0x99C7 fila 5, punto 28
+C 0x99CD medio caracter
+C 0x99D0 la otra mitad, una fila mas abajo
+C 0x99D6 medio caracter
+C 0x99D9 ya esta: no hace falta mirar mas lejos
+L 0x99DC hay_muro_izquierdo_4
+C 0x99DC lo que hay detras de los huecos de la izquierda
+C 0x99DF no hay
+L 0x99E1 una_fila_mas_abajo HL, una fila mas abajo
+C 0x99E1 una fila mas abajo
+L 0x99E6 un_caracter_lleno ocho lineas del color del muro
+C 0x99F1 de la forma a su color, en la VRAM
+C 0x99F5 su color
+C 0x99F6 de que color
+L 0x9A01 cuesta_izquierda_arriba un caracter en cuesta
+C 0x9A01 cuesta A
+L 0x9A04 pinta_la_cuesta
+C 0x9A0E de la forma a su color, en la VRAM
+C 0x9A12 su color
+C 0x9A13 de que color
+L 0x9A26 cuesta_izquierda_abajo un caracter en cuesta
+C 0x9A26 cuesta B
+L 0x9A33 cuesta_derecha_arriba un caracter en cuesta
+C 0x9A33 cuesta C
+L 0x9A40 cuesta_derecha_abajo un caracter en cuesta
+C 0x9A40 cuesta D
+L 0x9A4D esquina_de_la_vista HL, donde empieza el dibujo en tres dimensiones
+C 0x9A4E la tabla de los dibujos de los caracteres
+L 0x9A57 dibujado ya esta: no hace falta mirar mas lejos
+L 0x9A5B color_de_frente segun sea muro, puerta secreta o puerta
+C 0x9A63 el color de los muros de frente
+L 0x9A66 color_de_frente_p1
+C 0x9A66 de que color
+L 0x9A6A color_de_frente_p2
+C 0x9A6A el color de las puertas
+L 0x9A6F color_de_frente_p3
+C 0x9A6F el color de las puertas secretas
+L 0x9A74 color_de_lado segun sea muro, puerta secreta o puerta
+C 0x9A7C el color de los muros de lado
+B 0x9A81 ===== HACER UN PERSONAJE =====
+L 0x9A81 menu
+C 0x9A81 SCREEN 2, todo negro
+C 0x9A84 "THE BLACK ONYX *** MENU *** [1] なかまを つくる [2] ウツロの まちへ いく"
+C 0x9A87 el primer byte es la fila
+L 0x9A8D menu_p1
+C 0x9A90 1: hacer uno
+C 0x9A95 2: a la ciudad
+L 0x9B3A empieza_el_azar
+C 0x9B3E el numero de antes, para el azar
+L 0x9B42 azar un byte
+C 0x9B44 el numero de antes, para el azar
+C 0x9B4A C, uno mas
+C 0x9B50 C, uno mas
+C 0x9B56 C, uno mas
+C 0x9B5C C, uno mas
+C 0x9B65 el numero de antes, para el azar
+L 0x9B6D cuenta_un_bit C, uno mas
+L 0x9B6F hace_un_personaje
+L 0x9B72 otro_personaje
+C 0x9B75 columna 224
+C 0x9B7A fila 24
+C 0x9B7F cuarenta ceros
+C 0x9B82 hasta diez letras; Z, si ninguna
+C 0x9B88 Z, si hay uno con el mismo nombre
+C 0x9B90 limpia las tres filas de abajo
+C 0x9B93 sale en la casilla 11, 1, al lado de la puerta
+C 0x9B96 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9B9C una ficha suelta: la que se hace, se carga o se guarda
+C 0x9B9F FFh: si
+C 0x9BA1 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BA6 una ficha suelta: la que se hace, se carga o se guarda
+L 0x9BA9 tira_los_dados vida, destreza y fuerza, del 1 al 16
+C 0x9BA9 del 1 al 16
+C 0x9BAC una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BAF una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BB3 del 1 al 16
+C 0x9BB6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BBB del 1 al 16
+C 0x9BBE una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BC2 si no suman treinta, otra vez
+C 0x9BC4 vida, destreza y fuerza, del 1 al 16
+C 0x9BC6 un cuchillo
+C 0x9BC8 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BCB a cero
+C 0x9BCC una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BCF un byte
+C 0x9BD6 de 50 a 113 monedas
+C 0x9BD7 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BDA la cabeza escogida
+C 0x9BDD una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BE1 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9BE4 "カセットの じゅんびを してください [RET]"
+C 0x9BE7 el primer byte es la fila
+C 0x9BF5 limpia las tres filas de abajo
+C 0x9BF8 "もうひとり つくりますか ? [Y/N]"
+C 0x9BFB el primer byte es la fila
+C 0x9BFE Z, si
+L 0x9C07 ya_esta_en_el_grupo
+C 0x9C07 limpia las tres filas de abajo
+C 0x9C0A un texto vacio
+C 0x9C0D el primer byte es la fila
+C 0x9C10 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9C13 lo escribe
+C 0x9C16 "は すでに います。 [ANY KEY]"
+C 0x9C19 lo escribe
+C 0x9C1F limpia las tres filas de abajo
+L 0x9C43 un_dado del 1 al 16
+C 0x9C44 un byte
+L 0x9C4C apunta_en_el_grupo la ficha suelta, al grupo
+C 0x9C4C cuantos son en el grupo
+C 0x9C4F cinco
+C 0x9C53 cuantos son en el grupo
+C 0x9C57 las fichas del grupo, de cuarenta bytes
+L 0x9C5D apunta_en_el_grupo_p1
+C 0x9C5E cuarenta bytes
+L 0x9C64 copia_al_grupo cuarenta bytes
+C 0x9C65 una ficha suelta: la que se hace, se carga o se guarda
+L 0x9C6B ficha_en_blanco cuarenta ceros
+C 0x9C6B una ficha suelta: la que se hace, se carga o se guarda
+C 0x9C6E 40 veces
+L 0x9C70 ficha_en_blanco_p1
+C 0x9C70 una ficha suelta: la que se hace, se carga o se guarda
+L 0x9C76 guarda_a_todos uno a uno
+C 0x9C76 cuantos son en el grupo
+C 0x9C7A las fichas del grupo, de cuarenta bytes
+L 0x9C7D guarda_a_todos_p1
+C 0x9C7F limpia el texto y los mensajes
+C 0x9C82 un texto vacio
+C 0x9C85 el primer byte es la fila
+C 0x9C8A lo escribe
+C 0x9C8D "の データを セーブしますか ? [Y/N]"
+C 0x9C90 lo escribe
+C 0x9C93 Z, si
+C 0x9C9A limpia el texto y los mensajes
+C 0x9CA0 el primer byte es la fila
+C 0x9CA6 limpia el texto y los mensajes
+C 0x9CA9 "Saving"
+C 0x9CAC el primer byte es la fila
+C 0x9CB1 lo escribe
+C 0x9CB6 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9CBC 40 bytes
+C 0x9CBE la X
+C 0x9CC1 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9CC7 4 bytes
+C 0x9CC9 el color que llevan encima
+C 0x9CCC una ficha suelta: la que se hace, se carga o se guarda
+C 0x9CCF la graba en la cinta
+L 0x9CD3 guarda_a_todos_p2
+C 0x9CD3 cuarenta bytes: la ficha siguiente
+L 0x9D0B lo_apunta_y_lo_guarda
+C 0x9D0B cuantos son en el grupo
+C 0x9D0E ya son cinco
+C 0x9D10 la ficha suelta, al grupo
+L 0x9D13 guarda_una_ficha la graba en la cinta
+C 0x9D13 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D16 la suma de los 39 primeros, al final
+L 0x9D1A suma_la_ficha
+C 0x9D1A una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D21 una ficha suelta: la que se hace, se carga o se guarda
+L 0x9D2A carga_una_ficha la lee de la cinta y la mete en el grupo
+C 0x9D2A limpia el texto y los mensajes
+C 0x9D30 el primer byte es la fila
+C 0x9D33 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D36 40 veces
+C 0x9D3E una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D41 39 veces
+L 0x9D45 comprueba_la_suma
+C 0x9D45 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D4F limpia el texto y los mensajes
+C 0x9D55 el primer byte es la fila
+C 0x9D58 una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D5B lo escribe
+C 0x9D61 lo escribe
+C 0x9D64 Z, si hay uno con el mismo nombre
+C 0x9D6C el primer byte es la fila
+C 0x9D6F una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D72 lo escribe
+C 0x9D78 lo escribe
+L 0x9D7D no_esta_en_el_grupo
+C 0x9D7D cuantos son en el grupo
+C 0x9D80 no hay nadie
+C 0x9D81 donde se grabo el, empieza el grupo
+C 0x9D83 Z, si se grabo donde esta el grupo
+C 0x9D8B el primer byte es la fila
+C 0x9D8E una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D91 lo escribe
+C 0x9D97 lo escribe
+L 0x9D9C el_primero_manda donde se grabo el, empieza el grupo
+C 0x9D9C una ficha suelta: la que se hace, se carga o se guarda
+C 0x9D9F la X
+C 0x9DA5 4 bytes
+L 0x9DA7 le_hace_sitio
+C 0x9DA7 cuantos son en el grupo
+C 0x9DAA no hay nadie
+C 0x9DB0 el primer byte es la fila
+C 0x9DB3 Z, si
+L 0x9DB8 le_hace_sitio_p1
+C 0x9DB8 la ficha suelta, al grupo
+C 0x9DBB nombres, vidas y figuras
+L 0x9DBE le_hace_sitio_p2
+C 0x9DBE cuantos son en el grupo
+C 0x9DC1 ya son cinco
+L 0x9DC5 otro_mas
+C 0x9DC8 el primer byte es la fila
+C 0x9DCB Z, si
+C 0x9DD0 limpia el texto y los mensajes
+C 0x9DD6 el primer byte es la fila
+C 0x9DDC la lee de la cinta y la mete en el grupo
+L 0x9DDF otro_mas_p1
+C 0x9DDF una ficha suelta: la que se hace, se carga o se guarda
+C 0x9DE2 el color que llevan encima
+C 0x9DE5 el color de los muros de lado, en el laberinto
+L 0x9DE9 error_de_la_cinta
+C 0x9DEF el primer byte es la fila
+C 0x9DF5 limpia el texto y los mensajes
+L 0x9DFA esta_en_el_mismo_sitio Z, si se grabo donde esta el grupo
+C 0x9DFA una ficha suelta: la que se hace, se carga o se guarda
+C 0x9DFD la X
+C 0x9E00 3 veces
+L 0x9E02 esta_en_el_mismo_sitio_p1
+C 0x9E03 una ficha suelta: la que se hace, se carga o se guarda
+L 0x9E0A pinta_el_grupo nombres, vidas y figuras
+C 0x9E0A cuantos son en el grupo
+C 0x9E11 el primer byte es la fila
+C 0x9E14 las fichas del grupo, de cuarenta bytes
+L 0x9E17 pinta_a_uno
+C 0x9E18 lo escribe
+C 0x9E1E lo escribe
+C 0x9E25 cuarenta bytes: la ficha siguiente
+C 0x9E2B las figuras, como van vestidas ahora
+L 0x9E2F sprite_de_su_barra
+C 0x9E39 la tabla de los sprites
+L 0x9E3D sprite_de_su_barra_p1
+C 0x9E44 cuatro bytes, y dieciseis lineas mas abajo
+L 0x9E47 sprite_de_su_barra_p2
+C 0x9E4B su vida, entera
+L 0x9E54 sprite_de_su_barra_p3
+C 0x9E65 los dibujos de los sprites
+C 0x9E68 un caracter a la derecha
+L 0x9E6B sprite_de_su_barra_p4
+L 0x9E72 sprite_de_su_barra_p5
+C 0x9E73 raya de la vida 2
+L 0x9E87 barras_de_uno
+C 0x9E87 a cero
+C 0x9E88 que mitad de la barra
+C 0x9E8C la tabla de los dibujos de los caracteres
+C 0x9E8F cuantos son en el grupo
+C 0x9E93 del primero al ultimo
+C 0x9E95 dos filas mas abajo
+L 0x9E98 barras_de_uno_p1
+C 0x9E9C la vida
+C 0x9EA1 la experiencia
+L 0x9EAA barra_de_vida la que tiene, sobre la que puede tener
+C 0x9EAC IX, los datos del numero A
+C 0x9EB1 el color de la barra, o en que columna esta la flecha
+C 0x9EB4 su vida, entera
+C 0x9EB7 una barra de A puntos
+C 0x9EBF el color de la barra, o en que columna esta la flecha
+C 0x9EC2 su vida
+C 0x9EC5 una barra de A puntos
+L 0x9ECA pinta_una_barra una barra de A puntos
+C 0x9ECA no pasa de 88 puntos
+L 0x9ED0 pinta_una_barra_p1
+C 0x9ED1 B, los enteros; C, lo que sobra en puntos
+C 0x9ED5 que mitad de la barra
+C 0x9ED8 la mitad de arriba
+L 0x9EDF pinta_una_barra_p2
+L 0x9EE3 pinta_una_barra_p3
+C 0x9EF1 de la forma a su color, en la VRAM
+C 0x9EF5 su color
+C 0x9EF6 el color de la barra, o en que columna esta la flecha
+C 0x9F01 un caracter a la derecha
+L 0x9F08 pinta_una_barra_p4
+C 0x9F12 de la forma a su color, en la VRAM
+C 0x9F16 su color
+C 0x9F17 el color de la barra, o en que columna esta la flecha
+L 0x9F20 pinta_una_barra_p5
+L 0x9F21 barra_de_experiencia
+C 0x9F22 IX, los datos del numero A
+C 0x9F25 su experiencia
+C 0x9F28 entre 2
+C 0x9F2B B, los enteros; C, lo que sobra en puntos
+L 0x9F34 barra_de_experiencia_p1
+C 0x9F3E de la forma a su color, en la VRAM
+C 0x9F42 su color
+C 0x9F49 un caracter a la derecha
+L 0x9F50 barra_de_experiencia_p2
+C 0x9F54 de la forma a su color, en la VRAM
+C 0x9F58 su color
+L 0x9F60 entre_ocho B, los enteros; C, lo que sobra en puntos
+L 0x9F65 entre_ocho_p1
+C 0x9F69 un punto mas
+L 0x9F6E entre_ocho_p2
+C 0x9F71 entre ocho
+L 0x9F91 acabado_el_grupo no queda nadie
+C 0x9F91 las diez filas de los nombres
+C 0x9F94 diez filas de doce caracteres
+C 0x9F97 limpia el texto y los mensajes
+C 0x9F9A las cinco filas de las figuras
+C 0x9F9D blanco
+C 0x9F9F el color de las letras
+C 0x9FA2 "+++ ぜんめつ しました +++"
+C 0x9FA5 el primer byte es la fila
+L 0x9FB1 quita_a_uno los de detras, un sitio adelante
+C 0x9FB2 cuantos son en el grupo
+C 0x9FB5 es el unico
+C 0x9FB7 no queda nadie
+C 0x9FBD las fichas del grupo, de cuarenta bytes
+L 0x9FC1 quita_a_uno_p1
+L 0x9FC8 quita_a_uno_p2
+C 0x9FCD cuantos hay detras
+L 0x9FD4 quita_a_uno_p3
+C 0x9FDC un sitio adelante
+L 0x9FDE quita_a_uno_p4
+C 0x9FDE cuantos son en el grupo
+C 0x9FE2 cuantos son en el grupo
+C 0x9FE5 las diez filas de los nombres
+C 0x9FE8 nombres, vidas y figuras
+L 0x9FEC quita_a_uno_p5
+L 0x9FF0 dibuja_al_grupo las figuras, como van vestidas ahora
+C 0x9FF0 las cinco filas de las figuras
+C 0x9FF3 cuantos son en el grupo
+C 0x9FF7 por 2
+C 0xA005 cual se dibuja, o en que fila esta la flecha
+L 0xA013 si_es_uno
+L 0xA017 si_son_dos
+L 0xA01E si_son_tres
+L 0xA028 si_son_cuatro
+L 0xA035 si_son_cinco
+L 0xA03F sitio_A
+C 0xA03F fila 13, punto 72
+C 0xA042 una figura, en ese sitio
+L 0xA044 sitio_B
+C 0xA044 fila 12, punto 72
+C 0xA047 una figura, en ese sitio
+L 0xA049 sitio_C
+C 0xA049 fila 13, punto 96
+C 0xA04C una figura, en ese sitio
+L 0xA04E sitio_D
+C 0xA04E fila 14, punto 96
+C 0xA051 una figura, en ese sitio
+L 0xA053 sitio_E
+C 0xA053 fila 13, punto 48
+C 0xA056 una figura, en ese sitio
+L 0xA058 sitio_F
+C 0xA058 fila 14, punto 48
+C 0xA05B una figura, en ese sitio
+L 0xA05D sitio_G
+C 0xA05D fila 12, punto 120
+C 0xA060 una figura, en ese sitio
+L 0xA062 sitio_H
+C 0xA062 fila 12, punto 24
+C 0xA065 una figura, en ese sitio
+L 0xA067 sitio_I
+C 0xA067 fila 12, punto 112
+C 0xA06A una figura, en ese sitio
+L 0xA06C sitio_J
+C 0xA06C fila 14, punto 88
+C 0xA06F una figura, en ese sitio
+L 0xA071 sitio_K
+C 0xA071 fila 12, punto 64
+C 0xA074 una figura, en ese sitio
+L 0xA076 sitio_L
+C 0xA076 fila 14, punto 40
+C 0xA079 una figura, en ese sitio
+L 0xA07B dibuja_uno_ahi una figura, en ese sitio
+C 0xA07B la tabla de los dibujos de los caracteres
+C 0xA07F o el casco
+C 0xA082 ropa o armadura
+C 0xA085 arma y escudo
+C 0xA088 cual se dibuja, o en que fila esta la flecha
+C 0xA08C cual se dibuja, o en que fila esta la flecha
+L 0xA090 por_dieciseis HL por dieciseis
+C 0xA090 por 16
+L 0xA095 dibuja_la_cabeza o el casco
+C 0xA096 cual se dibuja, o en que fila esta la flecha
+C 0xA099 IX, los datos del numero A
+C 0xA09C su casco
+C 0xA09F de ahi en adelante, cascos
+L 0xA0AE dibuja_la_cabeza_p1
+C 0xA0AE su casco
+L 0xA0B4 dibuja_la_cabeza_p2
+C 0xA0B7 HL por dieciseis
+C 0xA0BF forma y color
+L 0xA0C2 dibuja_la_cabeza_p3
+L 0xA0C4 dibuja_el_cuerpo ropa o armadura
+C 0xA0C5 cual se dibuja, o en que fila esta la flecha
+C 0xA0C8 IX, los datos del numero A
+C 0xA0CB su armadura
+C 0xA0D1 su ropa
+C 0xA0DA HL por dieciseis
+C 0xA0E6 forma y color
+L 0xA0EE dibuja_el_cuerpo_p1
+L 0xA0F0 dibuja_el_cuerpo_p2
+C 0xA0FB HL por dieciseis
+C 0xA0FE por 2
+C 0xA10A uno debajo de otro
+L 0xA10F dibuja_las_manos arma y escudo
+C 0xA10F su arma
+C 0xA116 una fila mas abajo y un caracter a la izquierda
+C 0xA11E forma y color
+L 0xA122 dibuja_el_escudo
+C 0xA122 su escudo
+C 0xA128 su armadura
+C 0xA12F una fila mas abajo y un caracter a la derecha
+C 0xA137 forma y color
+L 0xA13C con_escudo
+C 0xA144 HL por dieciseis
+C 0xA147 por 2
+C 0xA153 uno debajo de otro
+L 0xA158 con_arma
+C 0xA15C sin acarreo, para restar
+C 0xA169 HL por dieciseis
+C 0xA16C por 2
+C 0xA170 HL por dieciseis
+C 0xA178 uno debajo de otro
+L 0xA17E dibuja_las_piernas
+C 0xA17F dos filas mas abajo
+C 0xA187 forma y color
+L 0xA18C pinta_varios_caracteres uno debajo de otro
+C 0xA18D forma y color
+C 0xA190 el dibujo siguiente
+C 0xA195 una fila mas abajo
+L 0xA19E ficha_de IX, los datos del numero A
+C 0xA1A2 los otros bichos, de dieciocho
+C 0xA1A4 los once primeros, de 40 bytes
+C 0xA1A7 cuarenta bytes: la ficha siguiente
+L 0xA1AA ficha_de_p1
+L 0xA1B1 ficha_de_p2
+L 0xA1B7 ficha_de_los_demas los otros bichos, de dieciocho
+C 0xA1B7 las de los demas, de dieciocho
+L 0xA1C2 borra_los_nombres las diez filas de los nombres
+C 0xA1C2 la tabla de los dibujos de los caracteres
+C 0xA1C5 fila 1, punto 16
+L 0xA1CF borra_los_nombres_p1
+C 0xA1D3 nada
+C 0xA1D9 de la forma a su color, en la VRAM
+C 0xA1DD su color
+C 0xA1ED de la forma a su color, en la VRAM
+C 0xA1F1 su color
+C 0xA1F2 10 veces
+L 0xA1F7 borra_los_nombres_p2
+C 0xA1FB nada
+L 0xA204 borra_las_figuras las cinco filas de las figuras
+C 0xA204 la tabla de los dibujos de los caracteres
+C 0xA207 fila 12, punto 16
+C 0xA20C 5 veces
+L 0xA211 borra_las_figuras_p1
+C 0xA215 nada
+C 0xA21E de la forma a su color, en la VRAM
+C 0xA222 su color
+C 0xA223 5 veces
+L 0xA228 borra_las_figuras_p2
+C 0xA22C nada
+L 0xA23F ya_esta Z, si hay uno con el mismo nombre
+C 0xA23F cuantos son en el grupo
+C 0xA242 no hay nadie
+C 0xA246 las fichas del grupo, de cuarenta bytes
+L 0xA249 ya_esta_p1
+C 0xA24A una ficha suelta: la que se hace, se carga o se guarda
+L 0xA24D ya_esta_p2
+C 0xA251 una ficha suelta: la que se hace, se carga o se guarda
+L 0xA258 ya_esta_p3
+L 0xA25E ya_esta_p4
+L 0xA25F ya_esta_p5
+C 0xA260 cuarenta bytes: la ficha siguiente
+L 0xA267 ya_esta_p6
+L 0xA26B no_es_cero
+L 0xA26F espera_RETURN_2
+L 0xA272 espera_RETURN_2_p1
+L 0xA27A si_o_no Z, si
+C 0xA280 ¿"y"?
+C 0xA283 ¿"Y"?
+C 0xA286 ¿"n"?
+C 0xA28A ¿"N"?
+C 0xA28E Z, si
+L 0xA290 si_o_no_p1
+L 0xA294 escribe_hasta_el_cero_2 lo escribe
+C 0xA297 una letra, donde toque
+C 0xA29B lo escribe
+L 0xA34A borra_la_ficha
+C 0xA34A la tabla de los dibujos de los caracteres
+C 0xA34E fila 3, punto 72
+C 0xA352 nada
+C 0xA35A fila 8, punto 40
+C 0xA361 nada
+C 0xA366 de la forma a su color, en la VRAM
+C 0xA36A su color
+C 0xA36E nada
+C 0xA373 una fila mas abajo y un caracter a la izquierda
+C 0xA37A nada
+C 0xA37E una fila mas abajo y un caracter a la derecha
+C 0xA385 nada
+L 0xA38A marco_de_la_ficha
+C 0xA38A SCREEN 2, todo negro
+C 0xA392 una raya, en la columna D
+C 0xA39A una raya, en la columna D
+C 0xA3A2 una raya, en la columna D
+C 0xA3AA una raya, en la linea E
+C 0xA3B2 una raya, en la linea E
+C 0xA3BA una raya, en la linea E
+C 0xA3C2 una raya, en la linea E
+C 0xA3C8 el primer byte es la fila
+L 0xA3D6 teclea_el_nombre hasta diez letras; Z, si ninguna
+C 0xA3D9 limpia las tres filas de abajo
+C 0xA3DF el primer byte es la fila
+C 0xA3E2 una ficha suelta: la que se hace, se carga o se guarda
+C 0xA3E5 a cero
+C 0xA3E6 cuantas letras o cifras lleva
+L 0xA3E9 teclea_el_nombre_p1
+C 0xA3EC ¿"\"?
+C 0xA400 ¿"0"?
+C 0xA406 una letra, donde toque
+C 0xA409 cuantas letras o cifras lleva
+C 0xA40D cuantas letras o cifras lleva
+C 0xA410 diez
+L 0xA416 teclea_el_nombre_p2
+C 0xA418 cuantas letras o cifras lleva
+C 0xA41B no ha escrito nada
+C 0xA41D una ficha suelta: la que se hace, se carga o se guarda
+C 0xA420 columna 80
+C 0xA425 fila 24
+L 0xA42A teclea_el_nombre_p3
+C 0xA42A una ficha suelta: la que se hace, se carga o se guarda
+C 0xA42E una letra, donde toque
+L 0xA434 teclea_el_nombre_p4
+L 0xA438 borra_la_ultima
+C 0xA438 cuantas letras o cifras lleva
+C 0xA43B no ha escrito nada
+C 0xA43F cuantas letras o cifras lleva
+L 0xA44A borra_una_letra
+C 0xA45E nada
+L 0xA466 borra_el_mensaje_de_la_ficha limpia las tres filas de abajo
+C 0xA46C nada
+C 0xA476 nada
+C 0xA480 nada
+L 0xA4D9 elige_la_cabeza_y_la_ropa
+C 0xA4D9 FFh: si
+C 0xA4DB la cabeza escogida
+C 0xA4DE la ropa escogida
+C 0xA4E1 a cero
+C 0xA4E2 cual se dibuja, o en que fila esta la flecha
+C 0xA4E5 el color de la barra, o en que columna esta la flecha
+C 0xA4E8 la tabla de los sprites
+C 0xA510 diez seguidos
+C 0xA516 diez seguidos
+C 0xA51F diez seguidos
+L 0xA522 otra_eleccion
+C 0xA522 limpia las tres filas de abajo
+C 0xA528 el primer byte es la fila
+C 0xA52B otra tecla
+C 0xA52E limpia las tres filas de abajo
+C 0xA534 el primer byte es la fila
+C 0xA537 Z, si
+L 0xA53E otra_eleccion_p1
+L 0xA53F mueve_la_flecha otra tecla
+C 0xA549 la barra: esa
+C 0xA55E otra tecla
+L 0xA560 flecha_arriba
+C 0xA560 cual se dibuja, o en que fila esta la flecha
+C 0xA563 arriba del todo
+C 0xA564 otra tecla
+C 0xA567 cual se dibuja, o en que fila esta la flecha
+C 0xA56A otra tecla
+L 0xA56C flecha_a_la_derecha
+C 0xA56C el color de la barra, o en que columna esta la flecha
+C 0xA56F a la derecha del todo
+C 0xA571 otra tecla
+C 0xA574 el color de la barra, o en que columna esta la flecha
+C 0xA577 otra tecla
+L 0xA579 flecha_abajo
+C 0xA579 cual se dibuja, o en que fila esta la flecha
+C 0xA57C la fila de la ropa
+C 0xA57E otra tecla
+C 0xA581 cual se dibuja, o en que fila esta la flecha
+C 0xA584 otra tecla
+L 0xA586 flecha_a_la_izquierda
+C 0xA586 el color de la barra, o en que columna esta la flecha
+C 0xA589 a la izquierda del todo
+C 0xA58A otra tecla
+C 0xA58D el color de la barra, o en que columna esta la flecha
+C 0xA590 otra tecla
+L 0xA592 ya_ha_escogido
+C 0xA592 la cabeza escogida
+C 0xA596 otra tecla
+C 0xA598 la ropa escogida
+C 0xA59C otra tecla
+L 0xA59F pinta_la_flecha
+C 0xA59F la tabla de los sprites
+C 0xA5A2 cual se dibuja, o en que fila esta la flecha
+C 0xA5A5 los bits altos, abajo
+C 0xA5AF el color de la barra, o en que columna esta la flecha
+C 0xA5B2 los bits altos, abajo
+L 0xA5BC escoge_lo_senalado
+C 0xA5BC cual se dibuja, o en que fila esta la flecha
+C 0xA5BF la fila de la ropa
+C 0xA5C3 arriba del todo
+C 0xA5C4 el color de la barra, o en que columna esta la flecha
+L 0xA5CB escoge_lo_senalado_p1
+C 0xA5CB la cabeza escogida
+C 0xA5CE los bits altos, abajo
+C 0xA5D4 por 2
+C 0xA5D9 el que toca
+C 0xA5DD forma y color
+L 0xA5E1 escoge_la_ropa
+C 0xA5E1 el color de la barra, o en que columna esta la flecha
+C 0xA5E4 la ropa escogida
+C 0xA5E7 los bits altos, abajo
+C 0xA5ED por 2
+C 0xA5F2 el que toca
+C 0xA5F6 forma y color
+C 0xA5FF forma y color
+C 0xA608 forma y color
+C 0xA611 forma y color
+L 0xA615 diez_dibujos diez seguidos
+L 0xA617 diez_dibujos_p1
+C 0xA61A forma y color
+C 0xA624 dos caracteres a la derecha
+L 0xA62E pinta_un_caracter forma y color
+C 0xA639 de la forma a su color, en la VRAM
+L 0xA64E graba_en_la_cinta
+C 0xA656 con acarreo: ha fallado
+L 0xA658 graba_en_la_cinta_p1
+L 0xA669 lee_de_la_cinta
+C 0xA670 con acarreo: ha fallado
+L 0xA672 lee_de_la_cinta_p1
+L 0xA683 lee_de_la_cinta_p2
+L 0xA685 fallo_la_cinta con acarreo: ha fallado

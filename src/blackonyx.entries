@@ -1,0 +1,86 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4010   # INIT
+0x7774   # de la tabla 7754h
+0x7786   # de la tabla 7754h
+0x7798   # de la tabla 7754h
+0x779D   # de la tabla 7754h
+0x77AF   # de la tabla 7754h
+0x77C1   # de la tabla 7754h
+0x77DC   # de la tabla 7754h
+0x77DD   # de la tabla 7754h
+0x77E7   # de la tabla 7754h
+0x77F1   # de la tabla 7754h
+0x77FD   # de la tabla 7754h
+0x7809   # de la tabla 7754h
+0x7813   # de la tabla 7754h
+0x781E   # de la tabla 7754h
+0x7830   # de la tabla 7754h
+0x9456   # de la tabla 9448h
+0x945C   # de la tabla 9448h
+0x946A   # de la tabla 9448h
+0x9470   # de la tabla 9448h
+0xA013   # de la tabla A009h
+0xA017   # de la tabla A009h
+0xA01E   # de la tabla A009h
+0xA028   # de la tabla A009h
+0xA035   # de la tabla A009h
+0x7A57   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x7A62   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x7E5F   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x7F76   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x80DE   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8288   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8580   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8717   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8930   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8A67   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B18   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B1F   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B26   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B2D   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B34   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B3B   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B42   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B49   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B50   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B57   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B64   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B6B   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B72   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B79   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B80   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B8D   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B94   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8B9B   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BA2   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BA9   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BB0   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BB7   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BBE   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BC5   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BCC   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BD3   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BDA   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BE1   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BE8   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BEF   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BF6   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8BFD   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C04   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C0B   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C12   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C19   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C20   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C27   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C31   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C38   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C3F   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C46   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C4B   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C5C   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C6C   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x8C7C   # de la tabla 785Dh: que pasa al tocar una puerta o una pared
+0x476A   # codigo que no llama nadie
+0x7D4A   # codigo que no llama nadie
+0x98BB   # codigo que no llama nadie
+0x99BC   # codigo que no llama nadie
